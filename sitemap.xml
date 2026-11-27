@@ -1,12 +1,12 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
-  <url><loc>https://vectofab.netlify.app/</loc><lastmod>2026-11-27</lastmod><changefreq>monthly</changefreq><priority>1.0</priority></url>
-  <url><loc>https://vectofab.netlify.app/mkp-analyza.html</loc><lastmod>2026-11-27</lastmod><changefreq>monthly</changefreq><priority>0.9</priority></url>
-  <url><loc>https://vectofab.netlify.app/sluzby.html</loc><lastmod>2026-11-27</lastmod><changefreq>monthly</changefreq><priority>0.9</priority></url>
-  <url><loc>https://vectofab.netlify.app/poptavka.html</loc><lastmod>2026-11-27</lastmod><changefreq>yearly</changefreq><priority>0.9</priority></url>
-  <url><loc>https://vectofab.netlify.app/o-mne.html</loc><lastmod>2026-11-27</lastmod><changefreq>monthly</changefreq><priority>0.8</priority></url>
-  <url><loc>https://vectofab.netlify.app/cenik.html</loc><lastmod>2026-11-27</lastmod><changefreq>monthly</changefreq><priority>0.8</priority></url>
-  <url><loc>https://vectofab.netlify.app/fotogalerie.html</loc><lastmod>2026-11-27</lastmod><changefreq>weekly</changefreq><priority>0.7</priority></url>
-  <url><loc>https://vectofab.netlify.app/kontakt.html</loc><lastmod>2026-11-27</lastmod><changefreq>yearly</changefreq><priority>0.7</priority></url>
-  <url><loc>https://vectofab.netlify.app/gdpr.html</loc><lastmod>2026-11-27</lastmod><changefreq>yearly</changefreq><priority>0.3</priority></url>
+  <url><loc>https://vectofab.cz/</loc><lastmod>2026-11-27</lastmod><changefreq>monthly</changefreq><priority>1.0</priority></url>
+  <url><loc>https://vectofab.cz/mkp-analyza.html</loc><lastmod>2026-11-27</lastmod><changefreq>monthly</changefreq><priority>0.9</priority></url>
+  <url><loc>https://vectofab.cz/sluzby.html</loc><lastmod>2026-11-27</lastmod><changefreq>monthly</changefreq><priority>0.9</priority></url>
+  <url><loc>https://vectofab.cz/poptavka.html</loc><lastmod>2026-11-27</lastmod><changefreq>yearly</changefreq><priority>0.9</priority></url>
+  <url><loc>https://vectofab.cz/o-mne.html</loc><lastmod>2026-11-27</lastmod><changefreq>monthly</changefreq><priority>0.8</priority></url>
+  <url><loc>https://vectofab.cz/cenik.html</loc><lastmod>2026-11-27</lastmod><changefreq>monthly</changefreq><priority>0.8</priority></url>
+  <url><loc>https://vectofab.cz/fotogalerie.html</loc><lastmod>2026-11-27</lastmod><changefreq>weekly</changefreq><priority>0.7</priority></url>
+  <url><loc>https://vectofab.cz/kontakt.html</loc><lastmod>2026-11-27</lastmod><changefreq>yearly</changefreq><priority>0.7</priority></url>
+  <url><loc>https://vectofab.cz/gdpr.html</loc><lastmod>2026-11-27</lastmod><changefreq>yearly</changefreq><priority>0.3</priority></url>
 </urlset>

@@ -4,6 +4,11 @@ Datum: 26. 11. 2026 · Větev: `claude/printlab-vectofab-rebranding-7042bb` · Z
 
 > **Nic nebylo nasazeno ani pushnuto.** Merge do `main`, push a nasazení na Netlify jsou rozhodnutím majitele (viz kap. G).
 > Rollback: `git checkout backup/pre-vectofab-2026-11-26` nebo nemergovat větev.
+## Revize 11 – vlastní doména vectofab.cz (27. 11. 2026)
+
+- Ověřeno: DNS u Forpsi, vectofab.cz → Netlify (A 75.2.60.5), www → CNAME vectofab.netlify.app, platný HTTPS certifikát, www a http se přesměrovávají na https://vectofab.cz.
+- `SITE_URL` = https://vectofab.cz; v `netlify.toml` zapnuto 301 přesměrování vectofab.netlify.app → vectofab.cz (Netlify ho samo nedělalo).
+
 ## Revize 10 – nová adresa webu (27. 11. 2026)
 
 - Web na Netlify byl přejmenován, print-lab.netlify.app už neexistuje. `SITE_URL` je teď https://vectofab.netlify.app (canonical, OG, sitemap, robots, šablona přesměrování v `netlify.toml`).

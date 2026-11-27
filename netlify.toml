@@ -16,16 +16,15 @@
 
 # Původní URL (o-mne, fotogalerie, gdpr) zůstaly zachovány – SEO přesměrování nejsou potřeba.
 
-# ---- Příprava na vlastní doménu ----
-# Po připojení domény v Netlify (Domain management → nastavit jako Primary domain)
-# Netlify sám přesměruje *.netlify.app na primární doménu. Pokud je potřeba explicitně
-# (např. přechod ze staré domény), odkomentujte a upravte:
-# [[redirects]]
-#   from = "https://vectofab.netlify.app/*"
-#   to = "https://www.vectofab.cz/:splat"
-#   status = 301
-#   force = true
-# Poté: SITE_URL v tools/site.config.mjs → nová doména, spustit `node tools/build.mjs`.
+# ---- Vlastní doména ----
+# Primární doména: https://vectofab.cz (www → bez www řeší Netlify).
+# Adresa *.netlify.app se trvale přesměrovává na doménu (SEO: jedna kanonická adresa).
+[[redirects]]
+  from = "https://vectofab.netlify.app/*"
+  to = "https://vectofab.cz/:splat"
+  status = 301
+  force = true
+# Při změně domény upravit i SITE_URL v tools/site.config.mjs a spustit `node tools/build.mjs`.
 
 # ---- Bezpečnostní hlavičky (všechny stránky) ----
 # CSP pro veřejné stránky je v <meta http-equiv> v každé stránce (generuje tools/partials.mjs),

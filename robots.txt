@@ -2,4 +2,4 @@ User-agent: *
 Disallow: /admin/
 Disallow: /tools/
 
-Sitemap: https://vectofab.netlify.app/sitemap.xml
+Sitemap: https://vectofab.cz/sitemap.xml
