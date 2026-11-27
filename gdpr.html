@@ -1,237 +1,170 @@
 <!DOCTYPE html>
-<html lang="cs">
+<html lang="cs" class="no-js">
 <head>
   <meta charset="UTF-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <meta name="robots" content="noindex, follow">
-  <meta name="description" content="Zpracování osobních údajů — PRINT LAB, Ing. Marek Petschenka. Informace dle nařízení GDPR (EU) 2016/679.">
-  <title>Zpracování osobních údajů — PRINT LAB</title>
-  <link rel="manifest" href="manifest.json">
-  <link rel="stylesheet" href="css/style.css?v=4">
-  <link rel="icon" type="image/svg+xml" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'><rect width='32' height='32' rx='8' fill='%23f97316'/><text x='50%' y='55%' dominant-baseline='middle' text-anchor='middle' font-family='sans-serif' font-weight='800' font-size='14' fill='white'>PL</text></svg>">
-  <style>
-    .gdpr-section { background: var(--bg-primary); padding: var(--section-py) 0; }
-    .gdpr-content { max-width: 800px; margin: 0 auto; }
-    .gdpr-content h2 { font-size: 1.25rem; color: var(--accent); margin: 40px 0 12px; padding-bottom: 8px; border-bottom: 1px solid var(--border); }
-    .gdpr-content h2:first-of-type { margin-top: 0; }
-    .gdpr-content p { font-size: 0.925rem; color: var(--text-secondary); line-height: 1.75; margin-bottom: 14px; }
-    .gdpr-content ul { margin: 0 0 16px 20px; }
-    .gdpr-content li { font-size: 0.925rem; color: var(--text-secondary); line-height: 1.75; margin-bottom: 6px; }
-    .gdpr-content strong { color: var(--text-primary); }
-    .gdpr-table { width: 100%; border-collapse: collapse; margin: 16px 0 24px; font-size: 0.875rem; }
-    .gdpr-table th { background: var(--bg-card); color: var(--text-primary); font-weight: 600; padding: 12px 16px; text-align: left; border: 1px solid var(--border); }
-    .gdpr-table td { padding: 10px 16px; border: 1px solid var(--border); color: var(--text-secondary); vertical-align: top; }
-    .gdpr-table tr:nth-child(even) td { background: var(--bg-secondary); }
-    .gdpr-notice { background: var(--accent-subtle); border: 1px solid var(--accent-border); border-radius: var(--r-lg); padding: 20px 24px; margin-bottom: 32px; display: flex; gap: 14px; }
-    .gdpr-notice svg { flex-shrink: 0; color: var(--accent); margin-top: 2px; }
-    .gdpr-notice p { margin: 0; color: var(--text-secondary); font-size: 0.9rem; }
-    .gdpr-updated { font-size: 0.8rem; color: var(--text-muted); margin-top: 40px; padding-top: 20px; border-top: 1px solid var(--border); }
-  </style>
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <script>document.documentElement.classList.replace('no-js','js')</script>
+  <meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self' 'sha256-OuZY6WzJOIh2C89ThsUSxQtxIJomDP4jHuL8NXL3o5c=' https://identity.netlify.com; style-src 'self' 'unsafe-inline'; img-src 'self' data: blob: https:; font-src 'self'; connect-src 'self' https://api.web3forms.com; frame-src 'self' https://www.google.com https://maps.google.com; form-action 'self' https://api.web3forms.com; base-uri 'self'; object-src 'none'">
+  <title>Zpracování osobních údajů | VectoFab</title>
+  <meta name="description" content="Informace o zpracování osobních údajů na webu VectoFab podle nařízení (EU) 2016/679 (GDPR): správce, účely, příjemci, doba uchování a vaše práva.">
+  <meta name="robots" content="index, follow, max-image-preview:large">
+  <link rel="canonical" href="https://print-lab.netlify.app/gdpr.html">
+  <meta name="author" content="VectoFab – Ing. Marek Petschenka">
+  <meta name="theme-color" content="#0d0f12">
+  <meta property="og:type" content="website">
+  <meta property="og:site_name" content="VectoFab">
+  <meta property="og:locale" content="cs_CZ">
+  <meta property="og:url" content="https://print-lab.netlify.app/gdpr.html">
+  <meta property="og:title" content="Zpracování osobních údajů | VectoFab">
+  <meta property="og:description" content="Informace o zpracování osobních údajů na webu VectoFab podle nařízení (EU) 2016/679 (GDPR): správce, účely, příjemci, doba uchování a vaše práva.">
+  <meta property="og:image" content="https://print-lab.netlify.app/img/brand/og-image.jpg">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta property="og:image:alt" content="Logo VectoFab">
+  <meta name="twitter:card" content="summary_large_image">
+  <link rel="icon" href="/favicon.ico" sizes="48x48">
+  <link rel="icon" href="/favicon.png" type="image/png">
+  <link rel="apple-touch-icon" href="/img/brand/apple-touch-icon.png">
+  <link rel="manifest" href="/manifest.json">
+  <link rel="preload" href="/fonts/inter-latin.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="preload" href="/fonts/space-grotesk-latin.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="stylesheet" href="/css/style.css?v=13">
+  
+  <script type="application/ld+json">{"@context":"https://schema.org","@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"Úvod","item":"https://print-lab.netlify.app/"},{"@type":"ListItem","position":2,"name":"Zpracování osobních údajů","item":"https://print-lab.netlify.app/gdpr.html"}]}</script>
 </head>
 <body>
-
-<!-- NAVBAR -->
-<nav class="navbar scrolled">
-  <div class="container nav-inner">
-    <a href="index.html" class="logo">
-      <img src="img/logo-color.svg" class="logo-img" alt="Print Lab logo">
-      <span class="logo-text">
-        <span class="logo-main">PRINT LAB</span>
-        <span class="logo-sub">CAD &amp; 3D PRINTING | ING. MAREK PETSCHENKA</span>
-      </span>
+<div class="scroll-progress" aria-hidden="true"></div>
+<a class="skip-link" href="#obsah">Přeskočit na obsah</a>
+<header class="site-header">
+  <div class="container header-inner">
+    <a href="/" class="brand" aria-label="VectoFab – úvodní stránka">
+      <img class="brand-logo" src="/img/brand/vectofab-symbol.webp" alt="" width="312" height="239">
+      <span class="brand-text"><img class="brand-wordmark" src="/img/brand/vectofab-wordmark.webp" alt="VectoFab" width="457" height="45"><span class="brand-sub" data-cms="site-subtitle">CAD &amp; 3D PRINTING | ING. MAREK PETSCHENKA</span></span>
     </a>
-    <ul class="nav-links">
-      <li><a href="index.html">Úvod</a></li>
-      <li><a href="o-mne.html">O mně</a></li>
-      <li><a href="sluzby.html">Služby</a></li>
-      <li><a href="fotogalerie.html">Fotogalerie</a></li>
-      <li><a href="cenik.html">Ceník</a></li>
-      <li><a href="poptavka.html">Poptávka</a></li>
-      <li><a href="kontakt.html" class="btn-nav">Kontakt</a></li>
-    </ul>
-    <button class="menu-toggle" aria-label="Otevřít menu">
-      <span></span><span></span><span></span>
-    </button>
-  </div>
-</nav>
-
-<main>
-
-<!-- PAGE HEADER -->
-<header class="page-header">
-  <div class="page-header-bg"></div>
-  <div class="page-header-orb"></div>
-  <div class="container page-header-content">
-    <div class="page-header-text">
-      <div class="breadcrumb">
-        <a href="index.html">Úvod</a>
-        <span class="sep">/</span>
-        <span>Zpracování osobních údajů</span>
-      </div>
-      <div class="section-label" style="margin-bottom:16px;">GDPR</div>
-      <h1 class="page-title">Zpracování <span class="gradient-text">osobních údajů</span></h1>
-      <p class="page-desc">Informace o zpracování osobních údajů dle nařízení Evropského parlamentu a Rady (EU) 2016/679 (GDPR).</p>
-    </div>
-    <div class="page-header-logo" aria-hidden="true">
-      <div class="ph-ring"></div>
-      <div class="ph-ring ph-ring-2"></div>
-      <div class="ph-ring ph-ring-3"></div>
-      <img src="img/logo-white.svg" class="ph-logo-img" alt="">
-    </div>
+    <button class="nav-toggle" type="button" aria-expanded="false" aria-controls="hlavni-navigace" aria-label="Otevřít menu"><span></span></button>
+    <nav class="nav" id="hlavni-navigace" aria-label="Hlavní navigace">
+      <ul class="nav-list">
+          <li><a class="nav-link" href="/">Úvod</a></li>
+          <li><a class="nav-link" href="/o-mne.html">O mně</a></li>
+          <li class="nav-item"><a class="nav-link" href="/sluzby.html">Služby<svg class="nav-caret" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M6 9l6 6 6-6"/></svg></a><ul class="nav-sub"><li><a href="/sluzby.html#print"><span class="ico"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 2L2 7l10 5 10-5z"/><path d="M2 17l10 5 10-5M2 12l10 5 10-5"/></svg></span><span><strong>3D tisk (FDM, FFF)</strong><small>Prototypy, funkční díly, designové objekty</small></span></a></li><li><a href="/sluzby.html#cad"><span class="ico"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 3l8 4.5v9L12 21l-8-4.5v-9z"/><path d="M12 12l8-4.5M12 12v9M12 12L4 7.5"/></svg></span><span><strong>CAD konstrukce</strong><small>3D modely, technické výkresy</small></span></a></li><li><a href="/sluzby.html#laser"><span class="ico"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 2v9"/><path d="M8 2h8"/><circle cx="12" cy="16" r="3"/><path d="M4 21h16"/></svg></span><span><strong>Laserové gravírování</strong><small>Dřevo, kov, plast, kůže</small></span></a></li><li><a href="/mkp-analyza.html"><span class="ico"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 20L12 4l9 16z"/><path d="M7.5 12h9M12 20l-4.5-8M12 20l4.5-8"/></svg></span><span><strong>MKP / FEM analýzy</strong><small>Napětí, deformace, tuhost</small></span></a></li></ul></li>
+          <li><a class="nav-link" href="/fotogalerie.html">Fotogalerie</a></li>
+          <li><a class="nav-link" href="/cenik.html">Ceník</a></li>
+          <li><a class="nav-link" href="/poptavka.html">Poptávka</a></li>
+      </ul>
+      <a href="/kontakt.html" class="btn btn-primary btn-sm nav-cta">Kontakt</a>
+    </nav>
   </div>
 </header>
+<main id="obsah">
 
-<!-- GDPR CONTENT -->
-<section class="gdpr-section">
-  <div class="container">
-    <div class="gdpr-content reveal">
-
-      <div class="gdpr-notice">
-        <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" style="width:20px;height:20px;"><circle cx="12" cy="12" r="10"/><line x1="12" y1="8" x2="12" y2="12"/><line x1="12" y1="16" x2="12.01" y2="16"/></svg>
-        <p>Vaše soukromí je pro nás důležité. Zpracováváme pouze údaje nezbytné pro vyřízení vašich poptávek a odpovědí na dotazy. Nikdy neprodáváme vaše údaje třetím stranám.</p>
-      </div>
-
-      <h2>1. Správce osobních údajů</h2>
-      <p>
-        <strong>Ing. Marek Petschenka</strong><br>
-        Věžnice 25, 588 27 Jamné u Jihlavy<br>
-        IČO: 08839204<br>
-        E-mail: <span data-email-text></span><br>
-        Telefon: +420 603 319 742
-      </p>
-      <p>Správce nejmenoval pověřence pro ochranu osobních údajů (DPO), neboť zpracování nepodléhá povinnosti jeho jmenování.</p>
-
-      <h2>2. Jaké osobní údaje zpracováváme</h2>
-      <p>V rámci provozu webu a vyřizování zakázek zpracováváme následující kategorie osobních údajů:</p>
-      <ul>
-        <li><strong>Identifikační údaje:</strong> jméno a příjmení</li>
-        <li><strong>Kontaktní údaje:</strong> e-mailová adresa, telefonní číslo</li>
-        <li><strong>Projektové podklady:</strong> popisy zakázek, technické soubory přiložené k poptávce (STL, PDF, DXF apod.)</li>
-        <li><strong>Komunikační záznamy:</strong> obsah zpráv zaslaných prostřednictvím kontaktního formuláře</li>
-      </ul>
-      <p>Nezpracováváme žádné citlivé osobní údaje (zvláštní kategorie údajů dle čl. 9 GDPR).</p>
-
-      <h2>3. Účel a právní základ zpracování</h2>
-      <table class="gdpr-table">
-        <thead>
-          <tr>
-            <th>Účel zpracování</th>
-            <th>Právní základ</th>
-            <th>Doba uchování</th>
-          </tr>
-        </thead>
-        <tbody>
-          <tr>
-            <td>Vyřízení nezávazné poptávky a příprava cenové nabídky</td>
-            <td>Oprávněný zájem (čl. 6 odst. 1 písm. f) GDPR)</td>
-            <td>6 měsíců od zaslání nabídky</td>
-          </tr>
-          <tr>
-            <td>Realizace zakázky a komunikace v průběhu výroby</td>
-            <td>Plnění smlouvy (čl. 6 odst. 1 písm. b) GDPR)</td>
-            <td>Po dobu trvání zakázky + 3 roky</td>
-          </tr>
-          <tr>
-            <td>Obecné dotazy zasílané přes kontaktní formulář</td>
-            <td>Oprávněný zájem (čl. 6 odst. 1 písm. f) GDPR)</td>
-            <td>12 měsíců od vyřízení dotazu</td>
-          </tr>
-          <tr>
-            <td>Plnění zákonných povinností (daňová evidence, účetnictví)</td>
-            <td>Právní povinnost (čl. 6 odst. 1 písm. c) GDPR)</td>
-            <td>10 let dle zákona o účetnictví</td>
-          </tr>
-        </tbody>
-      </table>
-
-      <h2>4. Příjemci osobních údajů</h2>
-      <p>Osobní údaje nejsou předávány třetím stranám za účelem marketingu ani prodeje. Zpracovatelé, kteří mohou mít přístup k vašim údajům v rámci technického zajištění provozu webu:</p>
-      <ul>
-        <li><strong>Netlify Inc.</strong> — hosting webu a zpracování formulářů (USA, zapojen do DPF EU–USA)</li>
-        <li><strong>Google LLC</strong> — zobrazení mapy na stránce Kontakt (za účelem lokalizace sídla)</li>
-      </ul>
-      <p>Osobní údaje nejsou předávány do třetích zemí mimo rámec výše uvedených zpracovatelů.</p>
-
-      <h2>5. Vaše práva</h2>
-      <p>Jako subjekt údajů máte tato práva, která můžete uplatnit zasláním e-mailu nebo písemnou žádostí na adresu sídla:</p>
-      <ul>
-        <li><strong>Právo na přístup</strong> — právo získat informaci o tom, jaké údaje o vás zpracováváme</li>
-        <li><strong>Právo na opravu</strong> — právo požádat o opravu nepřesných nebo doplnění neúplných údajů</li>
-        <li><strong>Právo na výmaz</strong> — právo požádat o smazání údajů, pokud odpadl důvod jejich zpracování</li>
-        <li><strong>Právo na omezení zpracování</strong> — právo požádat o dočasné omezení zpracování</li>
-        <li><strong>Právo na přenositelnost</strong> — právo obdržet své údaje ve strukturovaném, strojově čitelném formátu</li>
-        <li><strong>Právo vznést námitku</strong> — právo vznést námitku proti zpracování založenému na oprávněném zájmu</li>
-        <li><strong>Právo podat stížnost</strong> — právo podat stížnost u dozorového úřadu: <strong>Úřad pro ochranu osobních údajů</strong>, Pplk. Sochora 27, 170 00 Praha 7, <a href="https://www.uoou.cz" style="color:var(--accent);" rel="noopener noreferrer" target="_blank">www.uoou.cz</a></li>
-      </ul>
-      <p>Na vaše žádosti odpovídáme bez zbytečného odkladu, nejpozději do 30 dnů.</p>
-
-      <h2>6. Zabezpečení osobních údajů</h2>
-      <p>Přijali jsme technická a organizační opatření k ochraně vašich osobních údajů před neoprávněným přístupem, ztrátou nebo zničením:</p>
-      <ul>
-        <li>Web je provozován výhradně přes šifrované HTTPS spojení</li>
-        <li>Přístup k administraci webu je chráněn autentizací</li>
-        <li>Formulářová data jsou zpracovávána prostřednictvím zabezpečené platformy Netlify</li>
-        <li>K osobním údajům má přístup pouze správce (Ing. Marek Petschenka)</li>
-      </ul>
-
-      <h2>7. Soubory cookie</h2>
-      <p>Tento web nepoužívá analytické ani marketingové cookies. Při zobrazení mapy Google (stránka Kontakt) může Google LLC ukládat vlastní cookies dle svých podmínek ochrany soukromí. Mapa se načítá s nastaveným omezením oprávnění (sandbox).</p>
-
-      <h2>8. Kontakt pro ochranu osobních údajů</h2>
-      <p>Pro uplatnění svých práv nebo s dotazy k tomuto dokumentu nás kontaktujte:</p>
-      <p>
-        <strong>E-mail:</strong> <a href="#" data-email-link style="color:var(--accent);"><span data-email-text></span></a><br>
-        <strong>Telefon:</strong> +420 603 319 742<br>
-        <strong>Adresa:</strong> Věžnice 25, 588 27 Jamné u Jihlavy
-      </p>
-
-      <p class="gdpr-updated">Tento dokument byl naposledy aktualizován: <strong>27. března 2026</strong>. Vyhrazujeme si právo tento dokument aktualizovat v souladu se změnami legislativy nebo zpracování.</p>
-
+<section class="page-hero">
+  <div class="container page-hero-inner">
+    <div class="page-hero-text">
+      <nav class="breadcrumb" aria-label="Drobečková navigace"><a href="/">Úvod</a><span class="sep" aria-hidden="true">/</span><span aria-current="page">Zpracování osobních údajů</span></nav>
+      <p class="eyebrow">GDPR</p>
+      <h1>Zpracování osobních údajů</h1>
+      <p class="lead">Informace podle nařízení Evropského parlamentu a Rady (EU) 2016/679 (GDPR). Zpracovávám jen údaje nezbytné k vyřízení vašich dotazů a zakázek a neprodávám je třetím stranám.</p>
+      
     </div>
+    <div class="page-header-logo" aria-hidden="true"><div class="ph-ring"></div><div class="ph-ring ph-ring-2"></div><div class="ph-ring ph-ring-3"></div><img class="ph-logo-img" src="/img/brand/vectofab-symbol.webp" alt="" width="312" height="239"></div>
   </div>
 </section>
 
-</main>
+<section class="section">
+  <div class="container">
+    <div class="prose" style="max-width:820px">
+      <h2>1. Správce osobních údajů</h2>
+      <p>Správcem je <strong>Ing. Marek Petschenka</strong>, podnikající pod obchodní značkou VectoFab, IČO 08839204, se sídlem Věžnice 25, 588 27 Jamné u Jihlavy. Kontakt: telefon +420 603 319 742, e-mail <a href="kontakt.html" data-email-link><span data-email-text>uvedený na stránce Kontakt</span></a>.</p>
+      <p>Správce nejmenoval pověřence pro ochranu osobních údajů, protože mu tato povinnost nevzniká.</p>
 
-<!-- FOOTER -->
-<footer class="footer">
+      <h2>2. Jaké údaje zpracovávám</h2>
+      <ul>
+        <li><strong>Identifikační a kontaktní údaje:</strong> jméno a příjmení, e-mail, telefon, případně název firmy.</li>
+        <li><strong>Obsah komunikace:</strong> text zprávy či poptávky a údaje o zakázce (rozměry, materiál, termín, rozpočet).</li>
+        <li><strong>Přiložené soubory:</strong> modely, výkresy, fotografie a další technické podklady.</li>
+      </ul>
+      <p>Nezpracovávám zvláštní kategorie osobních údajů podle čl. 9 GDPR. Do příloh prosím nevkládejte osobní údaje, které k vyřízení zakázky nejsou potřeba.</p>
+
+      <h2>3. Účel, právní základ a doba uchování</h2>
+      <div class="table-scroll"><table class="data-table"><thead><tr><th scope="col">Účel</th><th scope="col">Právní základ</th><th scope="col">Doba uchování</th></tr></thead><tbody><tr><td>Vyřízení poptávky a příprava nabídky</td><td>Opatření před uzavřením smlouvy na žádost subjektu (čl. 6 odst. 1 písm. b) GDPR)</td><td>6 měsíců od zaslání nabídky, nedojde-li k uzavření smlouvy</td></tr><tr><td>Realizace zakázky a komunikace v jejím průběhu</td><td>Plnění smlouvy (čl. 6 odst. 1 písm. b) GDPR)</td><td>Po dobu trvání zakázky a 3 roky po jejím skončení</td></tr><tr><td>Odpověď na dotaz z kontaktního formuláře</td><td>Oprávněný zájem (čl. 6 odst. 1 písm. f) GDPR)</td><td>12 měsíců od vyřízení dotazu</td></tr><tr><td>Plnění zákonných povinností (daňová evidence)</td><td>Právní povinnost (čl. 6 odst. 1 písm. c) GDPR)</td><td>Po dobu stanovenou právními předpisy</td></tr></tbody></table></div>
+
+      <h2>4. Příjemci a zpracovatelé</h2>
+      <p>Údaje nepředávám třetím stranám pro marketingové účely. K technickému zajištění webu využívám tyto zpracovatele:</p>
+      <ul>
+        <li><strong>Netlify, Inc.</strong> (USA) – hosting webu a příjem poptávkového formuláře včetně příloh. Předání do USA probíhá v rámci EU–US Data Privacy Framework, případně na základě standardních smluvních doložek.</li>
+        <li><strong>Web3Forms</strong> – doručení zprávy z kontaktního formuláře na e-mail správce.</li>
+        <li><strong>Google LLC</strong> – mapa na stránce Kontakt, načte se pouze po vašem kliknutí.</li>
+        <li><strong>Poskytovatel e-mailové schránky</strong> správce – doručení a uchování e-mailové komunikace.</li>
+      </ul>
+
+      <h2>5. Cookies a měření návštěvnosti</h2>
+      <p>Web nepoužívá analytické ani marketingové cookies a neměří návštěvnost. Prvky webu se načítají z vlastního serveru. Pokud na stránce Kontakt kliknete na „Zobrazit mapu“, načte se obsah služby Google Maps, která může ukládat vlastní cookies podle podmínek společnosti Google.</p>
+
+      <h2>6. Vaše práva</h2>
+      <ul>
+        <li>právo na přístup k osobním údajům,</li>
+        <li>právo na opravu nepřesných či doplnění neúplných údajů,</li>
+        <li>právo na výmaz, pokud odpadl důvod zpracování,</li>
+        <li>právo na omezení zpracování,</li>
+        <li>právo na přenositelnost údajů,</li>
+        <li>právo vznést námitku proti zpracování na základě oprávněného zájmu,</li>
+        <li>právo podat stížnost u dozorového úřadu: Úřad pro ochranu osobních údajů, Pplk. Sochora 27, 170 00 Praha 7, <a href="https://uoou.gov.cz" target="_blank" rel="noopener noreferrer">uoou.gov.cz</a>.</li>
+      </ul>
+      <p>Práva můžete uplatnit e-mailem, telefonicky nebo písemně na adrese sídla. Na žádost odpovím bez zbytečného odkladu, nejpozději do jednoho měsíce.</p>
+
+      <h2>7. Zabezpečení</h2>
+      <ul>
+        <li>web je dostupný pouze přes šifrované spojení HTTPS,</li>
+        <li>přístup do administrace webu je chráněn přihlášením,</li>
+        <li>k údajům z formulářů má přístup pouze správce.</li>
+      </ul>
+      <p class="muted">Poslední aktualizace: 26. listopadu 2026.</p>
+    </div>
+  </div>
+</section>
+</main>
+<footer class="site-footer">
   <div class="container">
     <div class="footer-grid">
       <div class="footer-brand">
-        <a href="index.html" class="footer-logo logo">
-          <img src="img/logo-color.svg" class="logo-img" alt="Print Lab logo">
-          <span class="logo-text"><span class="logo-main">PRINT LAB</span><span class="logo-sub">CAD &amp; 3D PRINTING | ING. MAREK PETSCHENKA</span></span>
-        </a>
-        <p>Profesionální 3D tisk, laserové gravírování a CAD konstrukce na míru.</p>
+        <a href="/" class="footer-logo" aria-label="VectoFab – úvodní stránka"><img src="/img/brand/vectofab-logo.webp" alt="VectoFab" width="457" height="291" loading="lazy" decoding="async"></a>
+        <p>3D tisk, CAD konstrukce, laserové gravírování a MKP analýzy na míru.<br>Kvalita, přesnost a individuální přístup ke každé zakázce.</p>
       </div>
       <div class="footer-col">
-        <h4>Navigace</h4>
-        <ul class="footer-links">
-          <li><a href="index.html"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h14M12 5l7 7-7 7"/></svg>Úvod</a></li>
-          <li><a href="o-mne.html"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h14M12 5l7 7-7 7"/></svg>O mně</a></li>
-          <li><a href="sluzby.html"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h14M12 5l7 7-7 7"/></svg>Služby</a></li>
-          <li><a href="kontakt.html"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h14M12 5l7 7-7 7"/></svg>Kontakt</a></li>
+        <h2>Navigace</h2>
+        <ul>
+          <li><a href="/">Úvod</a></li>
+          <li><a href="/o-mne.html">O mně</a></li>
+          <li><a href="/sluzby.html">Služby</a></li>
+          <li><a href="/fotogalerie.html">Fotogalerie</a></li>
+          <li><a href="/cenik.html">Ceník</a></li>
+          <li><a href="/poptavka.html">Poptávka</a></li>
         </ul>
       </div>
       <div class="footer-col">
-        <h4>Kontakt</h4>
-        <div class="footer-contact-item" style="padding:8px 0;">
-          <div class="contact-icon"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07A19.5 19.5 0 0 1 4.69 12 19.79 19.79 0 0 1 1.6 3.49 2 2 0 0 1 3.55 1h3a2 2 0 0 1 2 1.72c.13.96.38 1.9.74 2.81a2 2 0 0 1-.45 2.11L7.91 8.6a16 16 0 0 0 6.09 6.09l.96-.96a2 2 0 0 1 2.11-.45c.91.36 1.85.61 2.81.74A2 2 0 0 1 22 16.92z"/></svg></div>
-          <div class="contact-text"><span class="contact-label">Telefon</span><span class="contact-value">+420 603 319 742</span></div>
-        </div>
-        <div class="footer-contact-item" style="padding:8px 0;">
-          <div class="contact-icon"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M4 4h16c1.1 0 2 .9 2 2v12c0 1.1-.9 2-2 2H4c-1.1 0-2-.9-2-2V6c0-1.1.9-2 2-2z"/><polyline points="22,6 12,13 2,6"/></svg></div>
-          <div class="contact-text"><span class="contact-label">E-mail</span><span class="contact-value" data-email-text></span></div>
-        </div>
+        <h2>Služby</h2>
+        <ul>
+          <li><a href="/sluzby.html#print">3D tisk (FDM, FFF)</a></li>
+          <li><a href="/sluzby.html#cad">CAD konstrukce</a></li>
+          <li><a href="/sluzby.html#laser">Laserové gravírování</a></li>
+          <li><a href="/mkp-analyza.html">MKP / FEM analýzy</a></li>
+        </ul>
+      </div>
+      <div class="footer-col">
+        <h2>Kontakt</h2>
+        <ul class="footer-contact">
+          <li><small>Telefon</small><a href="tel:+420603319742">+420 603 319 742</a></li>
+          <li><small>E-mail</small><a href="/kontakt.html" data-email-link><span data-email-text>napište mi</span></a></li>
+          <li><small>Adresa</small>Věžnice 25, 588 27 Jamné u Jihlavy</li>
+        </ul>
       </div>
     </div>
     <div class="footer-bottom">
-      <p>&copy; 2026 PRINT LAB — Ing. Marek Petschenka · IČO: 08839204 · <a href="gdpr.html" style="color:var(--accent);text-decoration:none;">Zpracování osobních údajů</a></p>
+      <p>© 2026 VectoFab — Ing. Marek Petschenka · IČO: 08839204 · <a href="/gdpr.html">Zpracování osobních údajů</a></p>
     </div>
   </div>
 </footer>
-
-<script src="js/main.js?v=7"></script>
-<script src="js/cms-loader.js?v=6"></script>
+<script src="/js/main.js?v=13" defer></script>
+<script src="/js/cms-loader.js?v=13" defer></script>
 </body>
 </html>

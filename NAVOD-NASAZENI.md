@@ -1,3 +1,5 @@
+> **Poznámka (11/2026):** Web byl přejmenován na **VectoFab** a HTML stránky se generují příkazem `node tools/build.mjs`. Struktura stránek, formuláře a postup přechodu na vlastní doménu jsou aktuálně popsány v [README.md](README.md) a [REBRANDING_REPORT.md](REBRANDING_REPORT.md). Níže je původní (historický) návod prvního nasazení.
+
 # 🚀 Postup nasazení webu PRINT LAB — GitHub + Netlify
 
 > **Co získáte:** Web dostupný na internetu zdarma, s automatickým HTTPS, s admin panelem pro úpravy obsahu.

@@ -1,566 +1,266 @@
 <!DOCTYPE html>
-<html lang="cs">
+<html lang="cs" class="no-js">
 <head>
   <meta charset="UTF-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <meta name="description" content="Print Lab — 3D tisk, laserové gravírování a CAD konstrukce. Proměňte svůj nápad v realitu. Ing. Marek Petschenka, Věžnice u Jihlavy.">
-  <title>PRINT LAB — 3D Tisk, Gravírování &amp; CAD | Marek Petschenka</title>
-  <!-- Open Graph -->
-  <meta property="og:type" content="website">
-  <meta property="og:url" content="https://print-lab.netlify.app/">
-  <meta property="og:title" content="PRINT LAB — 3D Tisk, Gravírování &amp; CAD">
-  <meta property="og:description" content="Zakázkový 3D tisk, laserové gravírování a CAD konstrukce. Ing. Marek Petschenka, Věžnice u Jihlavy.">
-  <meta property="og:image" content="https://print-lab.netlify.app/img/snapmaker.jpg">
-  <meta property="og:locale" content="cs_CZ">
-  <meta name="twitter:card" content="summary_large_image">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <script>document.documentElement.classList.replace('no-js','js')</script>
+  <meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self' 'sha256-OuZY6WzJOIh2C89ThsUSxQtxIJomDP4jHuL8NXL3o5c=' https://identity.netlify.com; style-src 'self' 'unsafe-inline'; img-src 'self' data: blob: https:; font-src 'self'; connect-src 'self' https://api.web3forms.com; frame-src 'self' https://www.google.com https://maps.google.com; form-action 'self' https://api.web3forms.com; base-uri 'self'; object-src 'none'">
+  <title>VectoFab — 3D tisk, CAD, gravírování &amp; MKP | Marek Petschenka</title>
+  <meta name="description" content="VectoFab — 3D tisk, laserové gravírování, CAD konstrukce a MKP analýzy. Proměňte svůj nápad v realitu. Ing. Marek Petschenka, Věžnice u Jihlavy.">
+  <meta name="robots" content="index, follow, max-image-preview:large">
   <link rel="canonical" href="https://print-lab.netlify.app/">
-  <link rel="manifest" href="manifest.json">
-  <link rel="stylesheet" href="css/style.css?v=4">
-  <link rel="preconnect" href="https://identity.netlify.com">
-  <script type="application/ld+json">
-  {
-    "@context": "https://schema.org",
-    "@type": "LocalBusiness",
-    "name": "PRINT LAB",
-    "description": "Zakázkový 3D tisk FDM, laserové gravírování a CAD konstrukce na míru. Ing. Marek Petschenka, Věžnice u Jihlavy.",
-    "url": "https://print-lab.netlify.app",
-    "telephone": "+420603319742",
-    "email": "cadprintlab.25@gmail.com",
-    "address": {
-      "@type": "PostalAddress",
-      "streetAddress": "Věžnice 25",
-      "addressLocality": "Jamné u Jihlavy",
-      "postalCode": "588 27",
-      "addressCountry": "CZ"
-    },
-    "geo": {
-      "@type": "GeoCoordinates",
-      "latitude": 49.4497,
-      "longitude": 15.6203
-    },
-    "founder": {
-      "@type": "Person",
-      "name": "Ing. Marek Petschenka"
-    },
-    "hasOfferCatalog": {
-      "@type": "OfferCatalog",
-      "name": "Výrobní služby",
-      "itemListElement": [
-        { "@type": "Offer", "itemOffered": { "@type": "Service", "name": "3D tisk FDM" } },
-        { "@type": "Offer", "itemOffered": { "@type": "Service", "name": "Laserové gravírování" } },
-        { "@type": "Offer", "itemOffered": { "@type": "Service", "name": "CAD konstrukce" } }
-      ]
-    },
-    "priceRange": "Kč",
-    "currenciesAccepted": "CZK",
-    "areaServed": "CZ",
-    "openingHoursSpecification": {
-      "@type": "OpeningHoursSpecification",
-      "dayOfWeek": ["Monday","Tuesday","Wednesday","Thursday","Friday"],
-      "opens": "08:00",
-      "closes": "17:00"
-    }
-  }
-  </script>
-  <link rel="icon" type="image/svg+xml" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'><rect width='32' height='32' rx='8' fill='%23f97316'/><text x='50%' y='55%' dominant-baseline='middle' text-anchor='middle' font-family='sans-serif' font-weight='800' font-size='14' fill='white'>PL</text></svg>">
+  <meta name="author" content="VectoFab – Ing. Marek Petschenka">
+  <meta name="theme-color" content="#0d0f12">
+  <meta property="og:type" content="website">
+  <meta property="og:site_name" content="VectoFab">
+  <meta property="og:locale" content="cs_CZ">
+  <meta property="og:url" content="https://print-lab.netlify.app/">
+  <meta property="og:title" content="VectoFab — 3D tisk, gravírování, CAD &amp; MKP analýzy">
+  <meta property="og:description" content="VectoFab — 3D tisk, laserové gravírování, CAD konstrukce a MKP analýzy. Proměňte svůj nápad v realitu. Ing. Marek Petschenka, Věžnice u Jihlavy.">
+  <meta property="og:image" content="https://print-lab.netlify.app/img/brand/og-image.jpg">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta property="og:image:alt" content="Logo VectoFab">
+  <meta name="twitter:card" content="summary_large_image">
+  <link rel="icon" href="/favicon.ico" sizes="48x48">
+  <link rel="icon" href="/favicon.png" type="image/png">
+  <link rel="apple-touch-icon" href="/img/brand/apple-touch-icon.png">
+  <link rel="manifest" href="/manifest.json">
+  <link rel="preload" href="/fonts/inter-latin.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="preload" href="/fonts/space-grotesk-latin.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="stylesheet" href="/css/style.css?v=13">
+  
+  <script type="application/ld+json">{"@context":"https://schema.org","@type":"ProfessionalService","@id":"https://print-lab.netlify.app/#organizace","name":"VectoFab","slogan":"Konstrukce, simulace a digitální výroba","description":"Technické studio pro CAD konstrukci, MKP/FEM analýzy, 3D tisk FDM a laserové gravírování.","url":"https://print-lab.netlify.app/","logo":"https://print-lab.netlify.app/img/brand/icon-512.png","image":"https://print-lab.netlify.app/img/brand/og-image.jpg","telephone":"+420603319742","email":"info@vectofab.cz","founder":{"@type":"Person","name":"Ing. Marek Petschenka"},"address":{"@type":"PostalAddress","streetAddress":"Věžnice 25","addressLocality":"Jamné u Jihlavy","postalCode":"588 27","addressRegion":"Kraj Vysočina","addressCountry":"CZ"},"geo":{"@type":"GeoCoordinates","latitude":49.4497,"longitude":15.6203},"areaServed":{"@type":"Country","name":"Česká republika"},"priceRange":"Kč","currenciesAccepted":"CZK","openingHoursSpecification":{"@type":"OpeningHoursSpecification","dayOfWeek":["Monday","Tuesday","Wednesday","Thursday","Friday"],"opens":"08:00","closes":"17:00"},"knowsAbout":["CAD konstrukce","3D modelování","Metoda konečných prvků","Analýza napětí","Analýza deformací","3D tisk FDM","Laserové gravírování","Prototypová výroba"],"hasOfferCatalog":{"@type":"OfferCatalog","name":"Služby VectoFab","itemListElement":[{"@type":"Offer","itemOffered":{"@type":"Service","name":"3D tisk (FDM, FFF)","url":"https://print-lab.netlify.app/sluzby.html#print"}},{"@type":"Offer","itemOffered":{"@type":"Service","name":"CAD konstrukce","url":"https://print-lab.netlify.app/sluzby.html#cad"}},{"@type":"Offer","itemOffered":{"@type":"Service","name":"Laserové gravírování","url":"https://print-lab.netlify.app/sluzby.html#laser"}},{"@type":"Offer","itemOffered":{"@type":"Service","name":"MKP / FEM analýzy","url":"https://print-lab.netlify.app/mkp-analyza.html"}}]}}</script>
+  <script type="application/ld+json">{"@context":"https://schema.org","@type":"WebSite","@id":"https://print-lab.netlify.app/#web","url":"https://print-lab.netlify.app/","name":"VectoFab","inLanguage":"cs-CZ","publisher":{"@id":"https://print-lab.netlify.app/#organizace"}}</script>
 </head>
 <body>
-
-<!-- ===================== NAVBAR ===================== -->
-<nav class="navbar">
-  <div class="container nav-inner">
-    <a href="index.html" class="logo">
-      <img src="img/logo-color.svg" class="logo-img" alt="Print Lab Logo">
-      <span class="logo-text">
-        <span class="logo-main" data-cms="site-name">PRINT LAB</span>
-        <span class="logo-sub" data-cms="site-subtitle">CAD &amp; 3D PRINTING | Ing. MAREK PETSCHENKA</span>
-      </span>
+<div class="scroll-progress" aria-hidden="true"></div>
+<a class="skip-link" href="#obsah">Přeskočit na obsah</a>
+<header class="site-header">
+  <div class="container header-inner">
+    <a href="/" class="brand" aria-label="VectoFab – úvodní stránka">
+      <img class="brand-logo" src="/img/brand/vectofab-symbol.webp" alt="" width="312" height="239">
+      <span class="brand-text"><img class="brand-wordmark" src="/img/brand/vectofab-wordmark.webp" alt="VectoFab" width="457" height="45"><span class="brand-sub" data-cms="site-subtitle">CAD &amp; 3D PRINTING | ING. MAREK PETSCHENKA</span></span>
     </a>
-    <ul class="nav-links">
-      <li><a href="index.html" class="active">Úvod</a></li>
-      <li><a href="o-mne.html">O mně</a></li>
-      <li><a href="sluzby.html">Služby</a></li>
-      <li><a href="fotogalerie.html">Fotogalerie</a></li>
-      <li><a href="cenik.html">Ceník</a></li>
-      <li><a href="poptavka.html">Poptávka</a></li>
-      <li><a href="kontakt.html" class="btn-nav">Kontakt</a></li>
-    </ul>
-    <button class="menu-toggle" aria-label="Otevřít menu">
-      <span></span><span></span><span></span>
-    </button>
+    <button class="nav-toggle" type="button" aria-expanded="false" aria-controls="hlavni-navigace" aria-label="Otevřít menu"><span></span></button>
+    <nav class="nav" id="hlavni-navigace" aria-label="Hlavní navigace">
+      <ul class="nav-list">
+          <li><a class="nav-link" href="/" aria-current="page">Úvod</a></li>
+          <li><a class="nav-link" href="/o-mne.html">O mně</a></li>
+          <li class="nav-item"><a class="nav-link" href="/sluzby.html">Služby<svg class="nav-caret" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M6 9l6 6 6-6"/></svg></a><ul class="nav-sub"><li><a href="/sluzby.html#print"><span class="ico"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 2L2 7l10 5 10-5z"/><path d="M2 17l10 5 10-5M2 12l10 5 10-5"/></svg></span><span><strong>3D tisk (FDM, FFF)</strong><small>Prototypy, funkční díly, designové objekty</small></span></a></li><li><a href="/sluzby.html#cad"><span class="ico"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 3l8 4.5v9L12 21l-8-4.5v-9z"/><path d="M12 12l8-4.5M12 12v9M12 12L4 7.5"/></svg></span><span><strong>CAD konstrukce</strong><small>3D modely, technické výkresy</small></span></a></li><li><a href="/sluzby.html#laser"><span class="ico"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 2v9"/><path d="M8 2h8"/><circle cx="12" cy="16" r="3"/><path d="M4 21h16"/></svg></span><span><strong>Laserové gravírování</strong><small>Dřevo, kov, plast, kůže</small></span></a></li><li><a href="/mkp-analyza.html"><span class="ico"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 20L12 4l9 16z"/><path d="M7.5 12h9M12 20l-4.5-8M12 20l4.5-8"/></svg></span><span><strong>MKP / FEM analýzy</strong><small>Napětí, deformace, tuhost</small></span></a></li></ul></li>
+          <li><a class="nav-link" href="/fotogalerie.html">Fotogalerie</a></li>
+          <li><a class="nav-link" href="/cenik.html">Ceník</a></li>
+          <li><a class="nav-link" href="/poptavka.html">Poptávka</a></li>
+      </ul>
+      <a href="/kontakt.html" class="btn btn-primary btn-sm nav-cta">Kontakt</a>
+    </nav>
   </div>
-</nav>
+</header>
+<main id="obsah">
 
-<main>
-
-<!-- ===================== HERO ===================== -->
-<section class="hero">
-  <div class="hero-bg">
-    <div class="hero-grid"></div>
-    <div class="hero-orb hero-orb-1"></div>
-    <div class="hero-orb hero-orb-2"></div>
-    <div class="hero-orb hero-orb-3"></div>
+<div class="rebrand-bar" role="note" aria-label="Oznámení o rebrandingu">
+  <div class="container rebrand-inner">
+    <span class="rebrand-tag"><span class="rebrand-dot" aria-hidden="true"></span>Rebranding</span>
+    <p><strong>PRINT LAB se mění na VectoFab.</strong> Web je v procesu přestavby – obsah postupně doplňuji a rozšiřuji o MKP analýzy. Děkuji za pochopení.</p>
   </div>
-
-  <div class="container">
-    <div class="hero-content">
-      <!-- Left: Text -->
-      <div class="hero-text">
-        <div class="hero-badge">
-          <span class="badge-dot"></span>
-          Dostupný 3D tisk, CAD &amp; laserové gravírování
-        </div>
-
-        <h1 class="hero-title">
-          <span class="hero-line-white">Od nápadu</span>
-          <span class="gradient-text">k hotovému výrobku</span>
-        </h1>
-
-        <p class="hero-desc" data-cms="hero-description">
-          3D tisk, CAD konstrukce a laserové gravírování na míru.<br>
-          Rychle, přesně s osobním přístupem.
-        </p>
-
-        <div class="hero-cta">
-          <a href="poptavka.html" class="btn btn-primary btn-lg">
-            <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07A19.5 19.5 0 0 1 4.69 12 19.79 19.79 0 0 1 1.6 3.49 2 2 0 0 1 3.55 1h3a2 2 0 0 1 2 1.72c.13.96.38 1.9.74 2.81a2 2 0 0 1-.45 2.11L7.91 8.6a16 16 0 0 0 6.09 6.09l.96-.96a2 2 0 0 1 2.11-.45c.91.36 1.85.61 2.81.74A2 2 0 0 1 22 16.92z"/></svg>
-            <span data-cms="cta-primary">Nezávazná poptávka</span>
-          </a>
-          <a href="sluzby.html" class="btn btn-secondary btn-lg btn-hero-secondary">
-            <span data-cms="cta-secondary">Naše služby</span>
-            <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h14M12 5l7 7-7 7"/></svg>
-          </a>
-        </div>
-
-        <div class="hero-stats">
-          <div class="hero-stat">
-            <div class="hero-stat-number"><span data-counter data-target="7" data-suffix="+">7+</span></div>
-            <div class="hero-stat-label">Let zkušeností</div>
-          </div>
-          <div class="hero-stat">
-            <div class="hero-stat-number"><span>100%</span></div>
-            <div class="hero-stat-label">Spokojenost zákazníků</div>
-          </div>
-          <div class="hero-stat">
-            <div class="hero-stat-number"><span>2×</span></div>
-            <div class="hero-stat-label">FDM 3D tiskárny</div>
-          </div>
-        </div>
+  <div class="rebrand-progress" aria-hidden="true"></div>
+</div>
+<section class="hero hero--classic">
+  <div class="hero-orbs" aria-hidden="true"><span class="hero-orb hero-orb-1"></span><span class="hero-orb hero-orb-2"></span><span class="hero-orb hero-orb-3"></span></div>
+  <div class="container hero-inner">
+    <div class="hero-text">
+      <div class="hero-badge"><span class="badge-dot"></span>Dostupný 3D tisk, CAD, laserové gravírování &amp; MKP analýzy</div>
+      <h1><span class="hero-line" data-cms="hero-headline1">Od nápadu</span> <span class="gradient-text" data-cms="hero-headline2">k hotovému výrobku</span></h1>
+      <p class="hero-lead" data-cms="hero-description">3D tisk, CAD konstrukce, laserové gravírování a MKP analýzy na míru. Rychle, přesně s osobním přístupem.</p>
+      <div class="btn-row">
+        <a href="poptavka.html" class="btn btn-primary btn-lg"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M22 16.9v3a2 2 0 0 1-2.2 2 19.8 19.8 0 0 1-8.6-3.1 19.5 19.5 0 0 1-6-6A19.8 19.8 0 0 1 2.1 4.2 2 2 0 0 1 4.1 2h3a2 2 0 0 1 2 1.7c.1 1 .4 1.9.7 2.8a2 2 0 0 1-.4 2.1L8.1 9.9a16 16 0 0 0 6 6l1.3-1.3a2 2 0 0 1 2.1-.4c.9.3 1.8.6 2.8.7a2 2 0 0 1 1.7 2z"/></svg><span data-cms="cta-primary">Poptávka zdarma</span></a>
+        <a href="sluzby.html" class="btn btn-ghost btn-lg"><span data-cms="cta-secondary">Prohlédnout služby</span> <svg class="arrow" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a>
       </div>
-
-      <!-- Right: White Logo Visual -->
-      <div class="hero-visual">
-        <div class="hero-logo-wrap">
-          <div class="hero-ring"></div>
-          <div class="hero-ring hero-ring-2"></div>
-          <div class="hero-ring hero-ring-3"></div>
-          <img src="img/logo-white.svg" class="hero-logo-img" alt="Print Lab 3D Tisk">
-
-          <!-- Floating info cards -->
-          <div class="hero-3d-card card-top-left">
-            <div class="card-icon">
-              <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 2L2 7l10 5 10-5-10-5zM2 17l10 5 10-5M2 12l10 5 10-5"/></svg>
-            </div>
-            <div>
-              <div class="card-label">Vrstva</div>
-              <div class="card-value">0,05 – 0,5 mm</div>
-            </div>
-          </div>
-
-          <div class="hero-3d-card card-top-right">
-            <div class="card-icon">
-              <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M13 2L3 14h9l-1 8 10-12h-9l1-8z"/></svg>
-            </div>
-            <div>
-              <div class="card-label">Rychlost tisku</div>
-              <div class="card-value">až 600 mm/s</div>
-            </div>
-          </div>
-
-          <div class="hero-3d-card card-bottom-left">
-            <div class="card-icon">
-              <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="10"/><path d="M12 6v6l4 2"/></svg>
-            </div>
-            <div>
-              <div class="card-label">Gravírování</div>
-              <div class="card-value">340 × 340 mm</div>
-            </div>
-          </div>
-
-          <div class="hero-3d-card card-bottom-right">
-            <div class="card-icon">
-              <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="2" y="3" width="20" height="14" rx="2" ry="2"/><path d="M8 21h8M12 17v4"/></svg>
-            </div>
-            <div>
-              <div class="card-label">CAD software</div>
-              <div class="card-value">Fusion 360 / ZW CAD</div>
-            </div>
-          </div>
-        </div>
+      <dl class="hero-facts">
+        <div class="hero-fact"><dd class="hero-stat-num"><span data-counter data-target="7" data-suffix="+">7+</span></dd><dt>Let zkušeností</dt></div>
+        <div class="hero-fact"><dd class="hero-stat-num">100%</dd><dt>Spokojenost zákazníků</dt></div>
+        <div class="hero-fact"><dd class="hero-stat-num">2×</dd><dt>FDM 3D tiskárny</dt></div>
+      </dl>
+    </div>
+    <div class="hero-visual">
+      <div class="hero-logo-wrap">
+        <div class="hero-ring" aria-hidden="true"></div>
+        <div class="hero-ring hero-ring-2" aria-hidden="true"></div>
+        <div class="hero-ring hero-ring-3" aria-hidden="true"></div>
+        <img class="hero-logo-img" src="/img/brand/vectofab-symbol.webp" alt="" width="312" height="239">
+        <div class="hero-3d-card card-top-left"><div class="card-icon"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 2L2 7l10 5 10-5z"/><path d="M2 17l10 5 10-5M2 12l10 5 10-5"/></svg></div><div><div class="card-label">3D tisk</div><div class="card-value">až 600 mm/s</div></div></div>
+        <div class="hero-3d-card card-top-right"><div class="card-icon"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 3l8 4.5v9L12 21l-8-4.5v-9z"/><path d="M12 12l8-4.5M12 12v9M12 12L4 7.5"/></svg></div><div><div class="card-label">CAD konstrukce</div><div class="card-value">Fusion 360 · ZW CAD</div></div></div>
+        <div class="hero-3d-card card-bottom-right"><div class="card-icon"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 2v9"/><path d="M8 2h8"/><circle cx="12" cy="16" r="3"/><path d="M4 21h16"/></svg></div><div><div class="card-label">Gravírování</div><div class="card-value">340 × 340 mm</div></div></div>
+        <div class="hero-3d-card card-bottom-left"><div class="card-icon"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 20L12 4l9 16z"/><path d="M7.5 12h9M12 20l-4.5-8M12 20l4.5-8"/></svg></div><div><div class="card-label">MKP simulace</div><div class="card-value">Napětí · deformace</div></div></div>
       </div>
     </div>
   </div>
 </section>
 
-<!-- ===================== STATS ===================== -->
-<section class="stats-section">
+<section class="stats-strip">
+  <div class="container stats-grid">
+    <div class="stat-item reveal"><div class="stat-number">320×330×350 mm</div><div class="stat-label">Max. tisková plocha</div></div>
+    <div class="stat-item reveal"><div class="stat-number"><span class="text-accent">až </span><span data-counter data-target="600" data-suffix=" mm/s">600 mm/s</span></div><div class="stat-label">Rychlost tisku</div></div>
+    <div class="stat-item reveal"><div class="stat-number"><span data-counter data-target="4" data-suffix="">4</span><span class="text-accent"> barvy</span></div><div class="stat-label">Vícebarevný tisk (IFS)</div></div>
+  </div>
+</section>
+
+<section class="section" id="sluzby">
   <div class="container">
-    <div class="stats-grid">
-      <div class="stat-item reveal">
-        <div class="stat-number">
-          <span>320×330×350 mm</span>
-        </div>
-        <div class="stat-label">Max. tisková plocha</div>
-      </div>
-      <div class="stat-item reveal reveal-delay-1">
-        <div class="stat-number">
-          <span style="color:var(--accent)">až </span><span data-counter data-target="600" data-suffix=" mm/s">600 mm/s</span>
-        </div>
-        <div class="stat-label">Rychlost tisku</div>
-      </div>
-      <div class="stat-item reveal reveal-delay-2">
-        <div class="stat-number">
-          <span data-counter data-target="4" data-suffix="">4</span>
-          <span style="color:var(--accent)"> barvy</span>
-        </div>
-        <div class="stat-label">Vícebarevný tisk (IFS)</div>
-      </div>
+    <div class="section-head section-head--center reveal">
+      <p class="eyebrow">Nabídka služeb</p>
+      <h2>Komplexní výrobní služby</h2>
+      <p>Od technického návrhu přes 3D tisk až po laserové gravírování a MKP analýzy.<br>Vše pod jednou střechou.</p>
+    </div>
+    <div class="grid-4">
+      <article class="card card--link service-card reveal">
+        <span class="ico"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 2L2 7l10 5 10-5z"/><path d="M2 17l10 5 10-5M2 12l10 5 10-5"/></svg></span>
+        
+        <h3><a href="sluzby.html#print" class="stretched">3D tisk (FDM, FFF)</a></h3>
+        <p>Tisk prototypů, funkčních dílů, designových objektů i technických komponent.<br>Široká škála materiálů: ABS, ASA, PA (Nylon), PETG, PETG-CF, PLA, PLA-CF, TPU.<br>Přesnost tisku ± 0,2 mm.</p>
+        <div class="tags"><span class="tag tag--accent">PLA / PLA-CF</span><span class="tag tag--accent">PETG / PETG-CF</span><span class="tag tag--accent">ABS / ASA</span><span class="tag tag--accent">PA (Nylon)</span><span class="tag tag--accent">TPU</span></div>
+        <span class="link-arrow" aria-hidden="true">Zjistit více <svg class="arrow" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></span>
+      </article>
+      <article class="card card--link service-card reveal">
+        <span class="ico"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 3l8 4.5v9L12 21l-8-4.5v-9z"/><path d="M12 12l8-4.5M12 12v9M12 12L4 7.5"/></svg></span>
+        
+        <h3><a href="sluzby.html#cad" class="stretched">CAD konstrukce</a></h3>
+        <p>Technické výkresy, 3D modely a konstrukční řešení. Práce ve Fusion 360 a ZW CAD. Podpora formátů STL, STEP, DWG, DXF. Návrh na přání ověřím MKP analýzou.</p>
+        <div class="tags"><span class="tag tag--accent">Fusion 360</span><span class="tag tag--accent">ZW CAD</span><span class="tag tag--accent">STEP/STL</span></div>
+        <span class="link-arrow" aria-hidden="true">Zjistit více <svg class="arrow" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></span>
+      </article>
+      <article class="card card--link service-card reveal">
+        <span class="ico"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 2v9"/><path d="M8 2h8"/><circle cx="12" cy="16" r="3"/><path d="M4 21h16"/></svg></span>
+        
+        <h3><a href="sluzby.html#laser" class="stretched">Laserové gravírování</a></h3>
+        <p>Detailní gravírování na dřevo, kov, plast a kůži. Dekorativní prvky, personalizované dárky, firemní branding a označování výrobků. Plocha až 340 × 340 mm.</p>
+        <div class="tags"><span class="tag tag--accent">Dřevo</span><span class="tag tag--accent">Kov</span><span class="tag tag--accent">Plast</span><span class="tag tag--accent">Kůže</span></div>
+        <span class="link-arrow" aria-hidden="true">Zjistit více <svg class="arrow" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></span>
+      </article>
+      <article class="card card--link service-card service-card--featured reveal">
+        <span class="ico"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 20L12 4l9 16z"/><path d="M7.5 12h9M12 20l-4.5-8M12 20l4.5-8"/></svg></span>
+        <span class="card-badge">Nová služba</span>
+        <h3><a href="mkp-analyza.html" class="stretched">MKP / FEM analýzy</a></h3>
+        <p>Pevnostní analýza metodou konečných prvků. Výpočet napětí, deformací a tuhosti dílu – kritická místa odhalíte dřív, než díl vyrobíte.</p>
+        <div class="tags"><span class="tag tag--accent">Von Mises</span><span class="tag tag--accent">Deformace</span><span class="tag tag--accent">Tuhost</span></div>
+        <span class="link-arrow" aria-hidden="true">Zjistit více <svg class="arrow" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></span>
+      </article>
     </div>
   </div>
 </section>
 
-<!-- ===================== SERVICES ===================== -->
-<section class="services-section" id="sluzby">
-  <div class="container">
-    <div class="section-header reveal">
-      <span class="section-label section-label-pulse">Nabídka služeb</span>
-      <h2 class="section-title">Komplexní výrobní služby</h2>
-      <p class="section-desc">Od technického návrhu přes 3D tisk až po laserové gravírování.<br>Vše pod jednou střechou.</p>
+<section class="section section--alt">
+  <div class="container split">
+    <div class="reveal">
+      <p class="eyebrow">Proč vybrat VectoFab</p>
+      <h2>Technická přesnost<br><span class="gradient-text">s lidským přístupem</span></h2>
+      <p class="lead" style="margin:1rem 0 2rem">Každý projekt je jedinečný. Přistupuji k němu osobitě a s plným nasazením — od konzultace přes návrh a MKP ověření až po finální výrobek.<br>Menší zakázky jsou vítány stejně jako větší projekty.</p>
+      <div class="feature-list">
+        <div class="feature"><span class="ico"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 6L9 17l-5-5"/></svg></span><div><h3>Individuální přístup</h3><p>Každou zakázku posuzuji samostatně dle vašich potřeb.</p></div></div>
+        <div class="feature"><span class="ico"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="10"/><path d="M12 6v6l4 2"/></svg></span><div><h3>Rychlé dodací lhůty</h3><p>Výrobní proces optimalizuji pro nejkratší možnou dobu.</p></div></div>
+        <div class="feature"><span class="ico"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 1v22M17 5H9.5a3.5 3.5 0 0 0 0 7h5a3.5 3.5 0 0 1 0 7H6"/></svg></span><div><h3>Férové ceny</h3><p>Transparentní ceník, žádné skryté poplatky.</p></div></div>
+        <div class="feature"><span class="ico"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M22 16.9v3a2 2 0 0 1-2.2 2 19.8 19.8 0 0 1-8.6-3.1 19.5 19.5 0 0 1-6-6A19.8 19.8 0 0 1 2.1 4.2 2 2 0 0 1 4.1 2h3a2 2 0 0 1 2 1.7c.1 1 .4 1.9.7 2.8a2 2 0 0 1-.4 2.1L8.1 9.9a16 16 0 0 0 6 6l1.3-1.3a2 2 0 0 1 2.1-.4c.9.3 1.8.6 2.8.7a2 2 0 0 1 1.7 2z"/></svg></span><div><h3>Komunikace na prvním místě</h3><p>Rychlá odezva a průběžné aktualizace stavu zakázky.</p></div></div>
+      </div>
     </div>
-
-    <div class="services-grid">
-      <!-- 3D Print -->
-      <div class="card service-card reveal">
-        <div class="service-icon service-icon-center">
-          <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 2L2 7l10 5 10-5-10-5zM2 17l10 5 10-5M2 12l10 5 10-5"/></svg>
-        </div>
-        <h3 class="service-card-title">3D Tisk (FDM, FFF)</h3>
-        <p class="service-card-desc">Tisk prototypů, funkčních dílů, designových objektů i technických komponent.<br>Široká škála materiálů: ABS, ASA, PA (Nylon), PETG, PETG-CF, PLA, PLA-CF, TPU.<br>Přesnost tisku ± 0,2 mm.</p>
-        <div class="service-tags" style="display:flex;gap:8px;flex-wrap:wrap;justify-content:center;">
-          <span class="tag tag-orange">PLA / PLA-CF</span>
-          <span class="tag tag-orange">PETG / PETG-CF</span>
-          <span class="tag tag-orange">ABS / ASA</span>
-          <span class="tag tag-orange">PA (Nylon)</span>
-          <span class="tag tag-orange">TPU</span>
-        </div>
-        <a href="sluzby.html#print" class="service-link service-link-center">
-          Zjistit více
-          <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h14M12 5l7 7-7 7"/></svg>
-        </a>
-      </div>
-
-      <!-- Laser -->
-      <div class="card service-card reveal reveal-delay-1">
-        <div class="service-icon service-icon-center">
-          <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M9 3H5a2 2 0 0 0-2 2v4m6-6h10a2 2 0 0 1 2 2v4M9 3v18m0 0h10a2 2 0 0 0 2-2V9M9 21H5a2 2 0 0 1-2-2V9m0 0h18"/></svg>
-        </div>
-        <h3 class="service-card-title">Laserové gravírování</h3>
-        <p class="service-card-desc">Detailní gravírování na dřevo, kov, plast a kůži. Dekorativní prvky, personalizované dárky, firemní branding a označování výrobků. Plocha až 340 × 340 mm.</p>
-        <div class="service-tags" style="display:flex;gap:8px;flex-wrap:wrap;justify-content:center;">
-          <span class="tag tag-orange">Dřevo</span>
-          <span class="tag tag-orange">Kov</span>
-          <span class="tag tag-orange">Plast</span>
-          <span class="tag tag-orange">Kůže</span>
-        </div>
-        <a href="sluzby.html#laser" class="service-link service-link-center">
-          Zjistit více
-          <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h14M12 5l7 7-7 7"/></svg>
-        </a>
-      </div>
-
-      <!-- CAD -->
-      <div class="card service-card reveal reveal-delay-2">
-        <div class="service-icon service-icon-center">
-          <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="3" width="18" height="18" rx="2" ry="2"/><line x1="3" y1="9" x2="21" y2="9"/><line x1="3" y1="15" x2="21" y2="15"/><line x1="9" y1="3" x2="9" y2="21"/><line x1="15" y1="3" x2="15" y2="21"/></svg>
-        </div>
-        <h3 class="service-card-title">CAD Konstrukce</h3>
-        <p class="service-card-desc">Technické výkresy, 3D modely a konstrukční řešení. Práce v Fusion 360 a ZW CAD. Podpora formátů STL, STEP, DWG, DXF. Konstrukční řešení na míru.</p>
-        <div class="service-tags" style="display:flex;gap:8px;flex-wrap:wrap;justify-content:center;">
-          <span class="tag tag-orange">Fusion 360</span>
-          <span class="tag tag-orange">ZW CAD</span>
-          <span class="tag tag-orange">STEP/STL</span>
-        </div>
-        <a href="sluzby.html#cad" class="service-link service-link-center">
-          Zjistit více
-          <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h14M12 5l7 7-7 7"/></svg>
-        </a>
-      </div>
+    <div class="reveal">
+      <div class="spec-panel" data-tabs>
+  <div class="spec-tabs" role="tablist" aria-label="Výrobní zařízení">
+    <button class="spec-tab" type="button" role="tab" id="tab-snapmaker" aria-selected="true" aria-controls="panel-snapmaker">Snapmaker 2.0 A350T</button>
+    <button class="spec-tab" type="button" role="tab" id="tab-flashforge" aria-selected="false" aria-controls="panel-flashforge" tabindex="-1">Flashforge AD5X</button>
+  </div>
+  <div class="spec-body" role="tabpanel" id="panel-snapmaker" aria-labelledby="tab-snapmaker">
+    <img class="spec-img" src="img/snapmaker.jpg" alt="Modulární stroj Snapmaker 2.0 A350T pro 3D tisk a laserové gravírování" width="800" height="450" loading="lazy" decoding="async">
+    <dl class="spec-list">
+      <div><dt>Tiskový prostor</dt><dd>320 × 330 × 350 mm</dd></div>
+      <div><dt>Výška vrstvy</dt><dd>0,05–0,5 mm</dd></div>
+      <div><dt>Teplota trysky / podložky</dt><dd>max. 300 / 100 °C</dd></div>
+      <div><dt>Vícebarevný tisk</dt><dd>2 barvy (dual extruder)</dd></div>
+      <div><dt>Laserové moduly</dt><dd>1,6 W 450 nm · 2 W 1064 nm</dd></div>
+    </dl>
+  </div>
+  <div class="spec-body" role="tabpanel" id="panel-flashforge" aria-labelledby="tab-flashforge" hidden>
+    <img class="spec-img" src="img/flashforge.jpg" alt="3D tiskárna Flashforge AD5X" width="800" height="450" loading="lazy" decoding="async">
+    <dl class="spec-list">
+      <div><dt>Tiskový prostor</dt><dd>220 × 220 × 220 mm</dd></div>
+      <div><dt>Výška vrstvy</dt><dd>0,05–0,35 mm</dd></div>
+      <div><dt>Teplota trysky / podložky</dt><dd>max. 320 / 110 °C</dd></div>
+      <div><dt>Vícebarevný tisk</dt><dd>až 4 barvy (systém IFS)</dd></div>
+      <div><dt>Kinematika</dt><dd>CoreXY, až 600 mm/s</dd></div>
+    </dl>
+  </div>
+</div>
     </div>
   </div>
 </section>
 
-<!-- ===================== FEATURES ===================== -->
-<section class="features-section">
+<section class="section" data-cms="reviews-section" hidden>
   <div class="container">
-    <div class="features-content">
-      <!-- Text side -->
-      <div class="features-text reveal">
-        <span class="section-label section-label-pulse">Proč vybrat Print Lab</span>
-        <h2>Technická přesnost<br><span class="gradient-text">s lidským přístupem</span></h2>
-        <p style="text-align:justify;">Každý projekt je jedinečný. Přistupuji k němu osobitě a s plným nasazením — od konzultace přes návrh až po finální výrobek.<br>Menší zakázky jsou vítány stejně jako větší projekty.</p>
-
-        <div class="features-list">
-          <div class="feature-item">
-            <div class="feature-icon">
-              <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><polyline points="20 6 9 17 4 12"/></svg>
-            </div>
-            <div class="feature-text">
-              <h4>Individuální přístup</h4>
-              <p>Každou zakázku posuzuji samostatně dle vašich potřeb.</p>
-            </div>
-          </div>
-
-          <div class="feature-item">
-            <div class="feature-icon">
-              <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="10"/><polyline points="12 6 12 12 16 14"/></svg>
-            </div>
-            <div class="feature-text">
-              <h4>Rychlé dodací lhůty</h4>
-              <p>Výrobní proces optimalizuji pro nejkratší možnou dobu.</p>
-            </div>
-          </div>
-
-          <div class="feature-item">
-            <div class="feature-icon">
-              <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><line x1="12" y1="1" x2="12" y2="23"/><path d="M17 5H9.5a3.5 3.5 0 0 0 0 7h5a3.5 3.5 0 0 1 0 7H6"/></svg>
-            </div>
-            <div class="feature-text">
-              <h4>Férové ceny</h4>
-              <p>Transparentní ceník, žádné skryté poplatky.</p>
-            </div>
-          </div>
-
-          <div class="feature-item">
-            <div class="feature-icon">
-              <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07A19.5 19.5 0 0 1 4.69 12 19.79 19.79 0 0 1 1.6 3.49 2 2 0 0 1 3.55 1h3a2 2 0 0 1 2 1.72c.13.96.38 1.9.74 2.81a2 2 0 0 1-.45 2.11L7.91 8.6a16 16 0 0 0 6.09 6.09l.96-.96a2 2 0 0 1 2.11-.45c.91.36 1.85.61 2.81.74A2 2 0 0 1 22 16.92z"/></svg>
-            </div>
-            <div class="feature-text">
-              <h4>Komunikace na prvním místě</h4>
-              <p>Rychlá odezva a průběžné aktualizace stavu zakázky.</p>
-            </div>
-          </div>
-        </div>
-      </div>
-
-      <!-- Visual panel — auto-switching printers -->
-      <div class="features-visual reveal reveal-delay-2">
-        <div class="features-panel" id="printer-panel">
-
-          <!-- Tab switcher -->
-          <div class="printer-tabs" role="tablist" aria-label="Výběr tiskárny">
-            <button type="button" class="printer-tab active" data-printer="snapmaker" role="tab" aria-selected="true" aria-controls="specs-snapmaker">Snapmaker 2.0 A350T</button>
-            <button type="button" class="printer-tab" data-printer="flashforge" role="tab" aria-selected="false" aria-controls="specs-flashforge">Flashforge AD5X</button>
-          </div>
-
-          <!-- SNAPMAKER -->
-          <div class="printer-specs active" id="specs-snapmaker" role="tabpanel" aria-labelledby="tab-snapmaker">
-            <div class="printer-img-wrap">
-              <img src="img/snapmaker.jpg" alt="Snapmaker 2.0 A350T" class="printer-img">
-            </div>
-            <div class="spec-row"><span class="spec-label">Tisková plocha</span><span class="spec-value">320 × 330 × 350 mm</span></div>
-            <div class="spec-row"><span class="spec-label">Výška vrstvy</span><span class="spec-value">0,05 – 0,5 mm</span></div>
-            <div class="spec-row"><span class="spec-label">Rychlost tisku</span><span class="spec-value">až 100 mm/s</span></div>
-            <div class="spec-row"><span class="spec-label">Teplota trysky</span><span class="spec-value">max. 300 °C</span></div>
-            <div class="spec-row"><span class="spec-label">Teplota podložky</span><span class="spec-value">max. 100 °C</span></div>
-            <div class="spec-row"><span class="spec-label">Počet barev (Dual)</span><span class="spec-value">až 2 barvy</span></div>
-            <div class="spec-row"><span class="spec-label">Laser</span><span class="spec-value">1,6 W (450 nm) / 2 W (1064 nm)</span></div>
-          </div>
-
-          <!-- FLASHFORGE AD5X -->
-          <div class="printer-specs" id="specs-flashforge" role="tabpanel" aria-labelledby="tab-flashforge">
-            <div class="printer-img-wrap">
-              <img src="img/flashforge.jpg" alt="Flashforge AD5X" class="printer-img">
-            </div>
-            <div class="spec-row"><span class="spec-label">Tisková plocha</span><span class="spec-value">220 × 220 × 220 mm</span></div>
-            <div class="spec-row"><span class="spec-label">Výška vrstvy</span><span class="spec-value">0,05 – 0,35 mm</span></div>
-            <div class="spec-row"><span class="spec-label">Rychlost tisku</span><span class="spec-value">až 600 mm/s</span></div>
-            <div class="spec-row"><span class="spec-label">Teplota trysky</span><span class="spec-value">max. 320 °C</span></div>
-            <div class="spec-row"><span class="spec-label">Teplota podložky</span><span class="spec-value">max. 110 °C</span></div>
-            <div class="spec-row"><span class="spec-label">Počet barev (IFS)</span><span class="spec-value">až 4 barvy</span></div>
-            <div class="spec-row"><span class="spec-label">Konstrukce</span><span class="spec-value">Core XY + Enclosure</span></div>
-          </div>
-
-        </div>
-      </div>
-    </div>
-  </div>
-</section>
-
-<!-- EQUIPMENT section removed — replaced by printer panel in features section -->
-
-<!-- ===================== REFERENCE ===================== -->
-<section class="reviews-section" data-cms="reviews-section" style="display:none;padding:var(--section-py) 0;">
-  <div class="container">
-    <div class="section-header reveal">
-      <span class="section-label section-label-pulse">Reference</span>
-      <h2 class="section-title">Co říkají <span class="gradient-text">zákazníci</span></h2>
-      <p class="section-desc">Zpětná vazba od lidí, pro které jsem už něco vyrobil.</p>
+    <div class="section-head section-head--center reveal">
+      <p class="eyebrow">Reference</p>
+      <h2>Co říkají <span class="gradient-text">zákazníci</span></h2>
+      <p>Zpětná vazba od lidí, pro které jsem už něco vyrobil.</p>
     </div>
     <div class="reviews-grid" data-cms="reviews-grid"></div>
   </div>
 </section>
 
-<!-- ===================== CTA SECTION ===================== -->
-<section class="cta-section">
+<section class="section section--tight">
   <div class="container">
-    <div class="cta-box reveal">
-      <h2>Máte v plánu nějaký projekt?<br><span class="gradient-text">Pojďme ho realizovat!</span></h2>
-      <p>Kontaktujte mě, rád se podívám na váš nápad a připravím nezávaznou nabídku.<br>Komunikace, spolehlivost a preciznost jsou mojí prioritou.</p>
-      <div class="cta-buttons">
-        <a href="poptavka.html" class="btn btn-primary btn-lg">
-          <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M21 15a2 2 0 0 1-2 2H7l-4 4V5a2 2 0 0 1 2-2h14a2 2 0 0 1 2 2z"/></svg>
-          Odeslat poptávku
-        </a>
-        <a href="cenik.html" class="btn btn-secondary btn-lg">
-          <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><line x1="8" y1="6" x2="21" y2="6"/><line x1="8" y1="12" x2="21" y2="12"/><line x1="8" y1="18" x2="21" y2="18"/><line x1="3" y1="6" x2="3.01" y2="6"/><line x1="3" y1="12" x2="3.01" y2="12"/><line x1="3" y1="18" x2="3.01" y2="18"/></svg>
-          Orientační ceník služeb
-        </a>
+    <div class="cta-band reveal">
+      <div>
+        <h2>Máte v plánu nějaký projekt?<br><span class="gradient-text">Pojďme ho realizovat!</span></h2>
+        <p>Kontaktujte mě, rád se podívám na váš nápad a připravím nezávaznou nabídku.<br>Komunikace, spolehlivost a preciznost jsou mojí prioritou.</p>
+      </div>
+      <div class="btn-row">
+        <a href="poptavka.html" class="btn btn-primary btn-lg"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M21 15a2 2 0 0 1-2 2H7l-4 4V5a2 2 0 0 1 2-2h14a2 2 0 0 1 2 2z"/></svg> Odeslat poptávku</a>
+        <a href="cenik.html" class="btn btn-ghost btn-lg"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 7h16M4 12h16M4 17h10"/></svg> Orientační ceník služeb</a>
       </div>
     </div>
   </div>
 </section>
-
 </main>
-
-<!-- ===================== FOOTER ===================== -->
-<footer class="footer">
+<footer class="site-footer">
   <div class="container">
     <div class="footer-grid">
-      <!-- Brand -->
       <div class="footer-brand">
-        <a href="index.html" class="footer-logo logo">
-          <img src="img/logo-color.svg" class="logo-img" alt="Print Lab logo">
-          <span class="logo-text">
-            <span class="logo-main">PRINT LAB</span>
-            <span class="logo-sub">CAD &amp; 3D PRINTING | ING. MAREK PETSCHENKA</span>
-          </span>
-        </a>
-        <p>3D tisk, CAD konstrukce a laserové gravírování na míru.<br>Kvalita, přesnost a individuální přístup ke každé zakázce.</p>
-        <div class="footer-social">
-          <a href="#" data-email-link class="social-link" aria-label="Email">
-            <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M4 4h16c1.1 0 2 .9 2 2v12c0 1.1-.9 2-2 2H4c-1.1 0-2-.9-2-2V6c0-1.1.9-2 2-2z"/><polyline points="22,6 12,13 2,6"/></svg>
-          </a>
-          <a href="tel:+420603319742" class="social-link" aria-label="Telefon">
-            <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07A19.5 19.5 0 0 1 4.69 12 19.79 19.79 0 0 1 1.6 3.49 2 2 0 0 1 3.55 1h3a2 2 0 0 1 2 1.72c.13.96.38 1.9.74 2.81a2 2 0 0 1-.45 2.11L7.91 8.6a16 16 0 0 0 6.09 6.09l.96-.96a2 2 0 0 1 2.11-.45c.91.36 1.85.61 2.81.74A2 2 0 0 1 22 16.92z"/></svg>
-          </a>
-        </div>
+        <a href="/" class="footer-logo" aria-label="VectoFab – úvodní stránka"><img src="/img/brand/vectofab-logo.webp" alt="VectoFab" width="457" height="291" loading="lazy" decoding="async"></a>
+        <p>3D tisk, CAD konstrukce, laserové gravírování a MKP analýzy na míru.<br>Kvalita, přesnost a individuální přístup ke každé zakázce.</p>
       </div>
-
-      <!-- Navigation -->
       <div class="footer-col">
-        <h4>Navigace</h4>
-        <ul class="footer-links">
-          <li><a href="index.html">
-            <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h14M12 5l7 7-7 7"/></svg>
-            Úvod
-          </a></li>
-          <li><a href="o-mne.html">
-            <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h14M12 5l7 7-7 7"/></svg>
-            O mně
-          </a></li>
-          <li><a href="sluzby.html">
-            <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h14M12 5l7 7-7 7"/></svg>
-            Služby
-          </a></li>
-          <li><a href="fotogalerie.html">
-            <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h14M12 5l7 7-7 7"/></svg>
-            Fotogalerie
-          </a></li>
-          <li><a href="cenik.html">
-            <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h14M12 5l7 7-7 7"/></svg>
-            Ceník
-          </a></li>
-          <li><a href="poptavka.html">
-            <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h14M12 5l7 7-7 7"/></svg>
-            Poptávka
-          </a></li>
+        <h2>Navigace</h2>
+        <ul>
+          <li><a href="/">Úvod</a></li>
+          <li><a href="/o-mne.html">O mně</a></li>
+          <li><a href="/sluzby.html">Služby</a></li>
+          <li><a href="/fotogalerie.html">Fotogalerie</a></li>
+          <li><a href="/cenik.html">Ceník</a></li>
+          <li><a href="/poptavka.html">Poptávka</a></li>
         </ul>
       </div>
-
-      <!-- Services -->
       <div class="footer-col">
-        <h4>Služby</h4>
-        <ul class="footer-links">
-          <li><a href="sluzby.html#print">
-            <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h14M12 5l7 7-7 7"/></svg>
-            3D Tisk (FDM, FFF)
-          </a></li>
-          <li><a href="sluzby.html#laser">
-            <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h14M12 5l7 7-7 7"/></svg>
-            Laserové gravírování
-          </a></li>
-          <li><a href="sluzby.html#cad">
-            <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h14M12 5l7 7-7 7"/></svg>
-            CAD služby
-          </a></li>
+        <h2>Služby</h2>
+        <ul>
+          <li><a href="/sluzby.html#print">3D tisk (FDM, FFF)</a></li>
+          <li><a href="/sluzby.html#cad">CAD konstrukce</a></li>
+          <li><a href="/sluzby.html#laser">Laserové gravírování</a></li>
+          <li><a href="/mkp-analyza.html">MKP / FEM analýzy</a></li>
         </ul>
       </div>
-
-      <!-- Contact -->
       <div class="footer-col">
-        <h4>Kontakt</h4>
-        <a href="tel:+420603319742" class="footer-contact-item" style="text-decoration:none;border-radius:var(--r-sm);padding:8px 0;">
-          <div class="contact-icon">
-            <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07A19.5 19.5 0 0 1 4.69 12 19.79 19.79 0 0 1 1.6 3.49 2 2 0 0 1 3.55 1h3a2 2 0 0 1 2 1.72c.13.96.38 1.9.74 2.81a2 2 0 0 1-.45 2.11L7.91 8.6a16 16 0 0 0 6.09 6.09l.96-.96a2 2 0 0 1 2.11-.45c.91.36 1.85.61 2.81.74A2 2 0 0 1 22 16.92z"/></svg>
-          </div>
-          <div class="contact-text">
-            <span class="contact-label">Telefon</span>
-            <span class="contact-value">+420 603 319 742</span>
-          </div>
-        </a>
-        <a href="#" data-email-link class="footer-contact-item" style="text-decoration:none;border-radius:var(--r-sm);padding:8px 0;">
-          <div class="contact-icon">
-            <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M4 4h16c1.1 0 2 .9 2 2v12c0 1.1-.9 2-2 2H4c-1.1 0-2-.9-2-2V6c0-1.1.9-2 2-2z"/><polyline points="22,6 12,13 2,6"/></svg>
-          </div>
-          <div class="contact-text">
-            <span class="contact-label">E-mail</span>
-            <span class="contact-value"><span data-email-text></span></span>
-          </div>
-        </a>
-        <div class="footer-contact-item" style="padding:8px 0;">
-          <div class="contact-icon">
-            <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0z"/><circle cx="12" cy="10" r="3"/></svg>
-          </div>
-          <div class="contact-text">
-            <span class="contact-label">Adresa</span>
-            <span class="contact-value">Věžnice 25, 588 27 Jamné u Jihlavy</span>
-          </div>
-        </div>
+        <h2>Kontakt</h2>
+        <ul class="footer-contact">
+          <li><small>Telefon</small><a href="tel:+420603319742">+420 603 319 742</a></li>
+          <li><small>E-mail</small><a href="/kontakt.html" data-email-link><span data-email-text>napište mi</span></a></li>
+          <li><small>Adresa</small>Věžnice 25, 588 27 Jamné u Jihlavy</li>
+        </ul>
       </div>
     </div>
-
     <div class="footer-bottom">
-      <p>&copy; 2026 PRINT LAB — Ing. Marek Petschenka · IČO: 08839204 · <a href="gdpr.html" style="color:var(--text-muted);text-decoration:none;" onmouseover="this.style.color='var(--accent)'" onmouseout="this.style.color='var(--text-muted)'">Zpracování osobních údajů</a></p>
+      <p>© 2026 VectoFab — Ing. Marek Petschenka · IČO: 08839204 · <a href="/gdpr.html">Zpracování osobních údajů</a></p>
     </div>
   </div>
 </footer>
-
-<script src="js/main.js?v=7"></script>
-  <script src="js/cms-loader.js?v=6"></script>
-
-  <!-- Netlify Identity Widget — zpracuje odkaz z pozvánkového e-mailu -->
-  <script src="https://identity.netlify.com/v1/netlify-identity-widget.js" crossorigin="anonymous"></script>
-  <script>
-    // Automaticky přesměruje po přihlášení/registraci na admin panel
-    if (window.netlifyIdentity) {
-      window.netlifyIdentity.on('init', function(user) {
-        if (!user) {
-          window.netlifyIdentity.on('login', function() {
-            document.location.href = '/admin/';
-          });
-        }
-      });
-    }
-  </script>
+<script src="/js/main.js?v=13" defer></script>
+<script src="/js/cms-loader.js?v=13" defer></script>
 </body>
 </html>

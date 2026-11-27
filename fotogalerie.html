@@ -1,158 +1,166 @@
 <!DOCTYPE html>
-<html lang="cs">
+<html lang="cs" class="no-js">
 <head>
   <meta charset="UTF-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <meta name="description" content="Fotogalerie Print Lab — ukázky realizovaných projektů 3D tisku, laserového gravírování a CAD konstrukce.">
-  <title>Fotogalerie — PRINT LAB</title>
-  <!-- Open Graph -->
-  <meta property="og:type" content="website">
-  <meta property="og:url" content="https://print-lab.netlify.app/fotogalerie.html">
-  <meta property="og:title" content="Fotogalerie — PRINT LAB">
-  <meta property="og:description" content="Ukázky realizovaných projektů 3D tisku, laserového gravírování a CAD konstrukce.">
-  <meta property="og:image" content="https://print-lab.netlify.app/img/snapmaker.jpg">
-  <meta property="og:locale" content="cs_CZ">
-  <meta name="twitter:card" content="summary_large_image">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <script>document.documentElement.classList.replace('no-js','js')</script>
+  <meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self' 'sha256-OuZY6WzJOIh2C89ThsUSxQtxIJomDP4jHuL8NXL3o5c=' https://identity.netlify.com; style-src 'self' 'unsafe-inline'; img-src 'self' data: blob: https:; font-src 'self'; connect-src 'self' https://api.web3forms.com; frame-src 'self' https://www.google.com https://maps.google.com; form-action 'self' https://api.web3forms.com; base-uri 'self'; object-src 'none'">
+  <title>Fotogalerie — ukázky realizovaných zakázek | VectoFab</title>
+  <meta name="description" content="Fotogalerie realizovaných zakázek VectoFab: 3D tisk, laserové gravírování a CAD modely. Načerpejte inspiraci pro váš vlastní projekt.">
+  <meta name="robots" content="index, follow, max-image-preview:large">
   <link rel="canonical" href="https://print-lab.netlify.app/fotogalerie.html">
-  <link rel="manifest" href="manifest.json">
-  <link rel="stylesheet" href="css/style.css?v=4">
-  <link rel="icon" type="image/svg+xml" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'><rect width='32' height='32' rx='8' fill='%23f97316'/><text x='50%' y='55%' dominant-baseline='middle' text-anchor='middle' font-family='sans-serif' font-weight='800' font-size='14' fill='white'>PL</text></svg>">
+  <meta name="author" content="VectoFab – Ing. Marek Petschenka">
+  <meta name="theme-color" content="#0d0f12">
+  <meta property="og:type" content="website">
+  <meta property="og:site_name" content="VectoFab">
+  <meta property="og:locale" content="cs_CZ">
+  <meta property="og:url" content="https://print-lab.netlify.app/fotogalerie.html">
+  <meta property="og:title" content="Fotogalerie — ukázky realizovaných zakázek | VectoFab">
+  <meta property="og:description" content="Fotogalerie realizovaných zakázek VectoFab: 3D tisk, laserové gravírování a CAD modely. Načerpejte inspiraci pro váš vlastní projekt.">
+  <meta property="og:image" content="https://print-lab.netlify.app/img/brand/og-image.jpg">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta property="og:image:alt" content="Logo VectoFab">
+  <meta name="twitter:card" content="summary_large_image">
+  <link rel="icon" href="/favicon.ico" sizes="48x48">
+  <link rel="icon" href="/favicon.png" type="image/png">
+  <link rel="apple-touch-icon" href="/img/brand/apple-touch-icon.png">
+  <link rel="manifest" href="/manifest.json">
+  <link rel="preload" href="/fonts/inter-latin.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="preload" href="/fonts/space-grotesk-latin.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="stylesheet" href="/css/style.css?v=13">
+  
+  <script type="application/ld+json">{"@context":"https://schema.org","@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"Úvod","item":"https://print-lab.netlify.app/"},{"@type":"ListItem","position":2,"name":"Fotogalerie","item":"https://print-lab.netlify.app/fotogalerie.html"}]}</script>
 </head>
 <body>
-
-<!-- NAVBAR -->
-<nav class="navbar scrolled">
-  <div class="container nav-inner">
-    <a href="index.html" class="logo">
-      <img src="img/logo-color.svg" class="logo-img" alt="Print Lab logo">
-      <span class="logo-text">
-        <span class="logo-main" data-cms="site-name">PRINT LAB</span>
-        <span class="logo-sub" data-cms="site-subtitle">CAD &amp; 3D PRINTING | ING. MAREK PETSCHENKA</span>
-      </span>
+<div class="scroll-progress" aria-hidden="true"></div>
+<a class="skip-link" href="#obsah">Přeskočit na obsah</a>
+<header class="site-header">
+  <div class="container header-inner">
+    <a href="/" class="brand" aria-label="VectoFab – úvodní stránka">
+      <img class="brand-logo" src="/img/brand/vectofab-symbol.webp" alt="" width="312" height="239">
+      <span class="brand-text"><img class="brand-wordmark" src="/img/brand/vectofab-wordmark.webp" alt="VectoFab" width="457" height="45"><span class="brand-sub" data-cms="site-subtitle">CAD &amp; 3D PRINTING | ING. MAREK PETSCHENKA</span></span>
     </a>
-    <ul class="nav-links">
-      <li><a href="index.html">Úvod</a></li>
-      <li><a href="o-mne.html">O mně</a></li>
-      <li><a href="sluzby.html">Služby</a></li>
-      <li><a href="fotogalerie.html" class="active">Fotogalerie</a></li>
-      <li><a href="cenik.html">Ceník</a></li>
-      <li><a href="poptavka.html">Poptávka</a></li>
-      <li><a href="kontakt.html" class="btn-nav">Kontakt</a></li>
-    </ul>
-    <button class="menu-toggle" aria-label="Otevřít menu">
-      <span></span><span></span><span></span>
-    </button>
-  </div>
-</nav>
-
-<main>
-
-<!-- PAGE HEADER -->
-<header class="page-header">
-  <div class="page-header-bg"></div>
-  <div class="page-header-orb"></div>
-  <div class="container page-header-content">
-    <div class="page-header-text">
-      <div class="breadcrumb">
-        <a href="index.html">Úvod</a>
-        <span class="sep">/</span>
-        <span>Fotogalerie</span>
-      </div>
-      <div class="section-label" style="margin-bottom:16px;">Ukázky práce</div>
-      <h1 class="page-title">Foto<span class="gradient-text">galerie</span></h1>
-      <p class="page-desc">Každý projekt je jedinečný. Prohlédněte si ukázky realizovaných zakázek a načerpejte inspiraci pro váš vlastní projekt.</p>
-    </div>
-    <div class="page-header-logo" aria-hidden="true">
-      <div class="ph-ring"></div>
-      <div class="ph-ring ph-ring-2"></div>
-      <div class="ph-ring ph-ring-3"></div>
-      <img src="img/logo-white.svg" class="ph-logo-img" alt="">
-    </div>
+    <button class="nav-toggle" type="button" aria-expanded="false" aria-controls="hlavni-navigace" aria-label="Otevřít menu"><span></span></button>
+    <nav class="nav" id="hlavni-navigace" aria-label="Hlavní navigace">
+      <ul class="nav-list">
+          <li><a class="nav-link" href="/">Úvod</a></li>
+          <li><a class="nav-link" href="/o-mne.html">O mně</a></li>
+          <li class="nav-item"><a class="nav-link" href="/sluzby.html">Služby<svg class="nav-caret" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M6 9l6 6 6-6"/></svg></a><ul class="nav-sub"><li><a href="/sluzby.html#print"><span class="ico"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 2L2 7l10 5 10-5z"/><path d="M2 17l10 5 10-5M2 12l10 5 10-5"/></svg></span><span><strong>3D tisk (FDM, FFF)</strong><small>Prototypy, funkční díly, designové objekty</small></span></a></li><li><a href="/sluzby.html#cad"><span class="ico"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 3l8 4.5v9L12 21l-8-4.5v-9z"/><path d="M12 12l8-4.5M12 12v9M12 12L4 7.5"/></svg></span><span><strong>CAD konstrukce</strong><small>3D modely, technické výkresy</small></span></a></li><li><a href="/sluzby.html#laser"><span class="ico"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 2v9"/><path d="M8 2h8"/><circle cx="12" cy="16" r="3"/><path d="M4 21h16"/></svg></span><span><strong>Laserové gravírování</strong><small>Dřevo, kov, plast, kůže</small></span></a></li><li><a href="/mkp-analyza.html"><span class="ico"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 20L12 4l9 16z"/><path d="M7.5 12h9M12 20l-4.5-8M12 20l4.5-8"/></svg></span><span><strong>MKP / FEM analýzy</strong><small>Napětí, deformace, tuhost</small></span></a></li></ul></li>
+          <li><a class="nav-link" href="/fotogalerie.html" aria-current="page">Fotogalerie</a></li>
+          <li><a class="nav-link" href="/cenik.html">Ceník</a></li>
+          <li><a class="nav-link" href="/poptavka.html">Poptávka</a></li>
+      </ul>
+      <a href="/kontakt.html" class="btn btn-primary btn-sm nav-cta">Kontakt</a>
+    </nav>
   </div>
 </header>
+<main id="obsah">
 
-<!-- GALLERY -->
-<section class="gallery-section">
-  <div class="container">
-
-    <!-- Filters -->
-    <div class="gallery-filters reveal" role="group" aria-label="Filtrování galerie">
-      <button class="filter-btn active" data-filter="all" aria-pressed="true">Vše</button>
-      <button class="filter-btn" data-filter="print" aria-pressed="false">3D Tisk</button>
-      <button class="filter-btn" data-filter="laser" aria-pressed="false">Gravírování</button>
-      <button class="filter-btn" data-filter="cad" aria-pressed="false">CAD Modely</button>
+<section class="page-hero">
+  <div class="container page-hero-inner">
+    <div class="page-hero-text">
+      <nav class="breadcrumb" aria-label="Drobečková navigace"><a href="/">Úvod</a><span class="sep" aria-hidden="true">/</span><span aria-current="page">Fotogalerie</span></nav>
+      <p class="eyebrow">Ukázky práce</p>
+      <h1>Foto<span class="gradient-text">galerie</span></h1>
+      <p class="lead">Každý projekt je jedinečný. Prohlédněte si ukázky realizovaných zakázek a načerpejte inspiraci pro váš vlastní projekt.</p>
+      
     </div>
+    <div class="page-header-logo" aria-hidden="true"><div class="ph-ring"></div><div class="ph-ring ph-ring-2"></div><div class="ph-ring ph-ring-3"></div><img class="ph-logo-img" src="/img/brand/vectofab-symbol.webp" alt="" width="312" height="239"></div>
+  </div>
+</section>
 
-    <!-- Gallery grid — obsah se načítá dynamicky z data/gallery/*.json (viz js/cms-loader.js) -->
-    <div class="gallery-grid reveal" data-cms="gallery-grid"></div>
-
-    <!-- Upload CTA -->
-    <div class="reveal" style="text-align:center;margin-top:56px;padding:48px;background:var(--bg-card);border:1px dashed var(--border-bright);border-radius:var(--r-xl);">
-      <div style="width:64px;height:64px;background:var(--accent-subtle);border:1px solid var(--accent-border);border-radius:var(--r-lg);display:flex;align-items:center;justify-content:center;margin:0 auto 16px;color:var(--accent);">
-        <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" style="width:28px;height:28px;"><rect x="3" y="3" width="18" height="18" rx="2" ry="2"/><circle cx="8.5" cy="8.5" r="1.5"/><polyline points="21 15 16 10 5 21"/></svg>
-      </div>
-      <h3 style="margin-bottom:8px;">Galerii průběžně doplňuji</h3>
-      <p style="font-size:0.9rem;color:var(--text-muted);max-width:400px;margin:0 auto 24px;">Reálné fotografie hotových zakázek přidávám průběžně. Ozvěte se mi přímo — ukázky rád pošlu.</p>
+<section class="section">
+  <div class="container">
+    <div class="gallery-filters" role="group" aria-label="Filtrování galerie">
+      <button class="filter-btn active" type="button" data-filter="all" aria-pressed="true">Vše</button>
+      <button class="filter-btn" type="button" data-filter="print" aria-pressed="false">3D Tisk</button>
+      <button class="filter-btn" type="button" data-filter="cad" aria-pressed="false">CAD Modely</button>
+      <button class="filter-btn" type="button" data-filter="laser" aria-pressed="false">Gravírování</button>
+    </div>
+    <div class="gallery-grid" data-cms="gallery-grid">
+      <div class="gallery-item" data-category="cad" tabindex="0" role="button" aria-label="Zvětšit: Pamětní cedule — CAD návrh pro CNC laser"><img src="img/gallery/cad-01.jpg" alt="Pamětní cedule — CAD návrh pro CNC laser" width="1400" height="873" loading="lazy" decoding="async"><div class="gallery-overlay"><div class="gallery-overlay-tag">CAD</div><div class="gallery-overlay-title">Pamětní cedule — CAD návrh pro CNC laser</div></div></div>
+      <div class="gallery-item" data-category="laser" tabindex="0" role="button" aria-label="Zvětšit: Tabulka s popisným číslem domu"><img src="img/gallery/laser-01.jpg" alt="Tabulka s popisným číslem domu" width="995" height="663" loading="lazy" decoding="async"><div class="gallery-overlay"><div class="gallery-overlay-tag">Gravírování</div><div class="gallery-overlay-title">Tabulka s popisným číslem domu</div></div></div>
+      <div class="gallery-item" data-category="laser" tabindex="0" role="button" aria-label="Zvětšit: Laserové gravírování"><img src="img/gallery/laser-02.jpg" alt="Laserové gravírování" width="1400" height="1400" loading="lazy" decoding="async"><div class="gallery-overlay"><div class="gallery-overlay-tag">Gravírování</div><div class="gallery-overlay-title">Laserové gravírování</div></div></div>
+      <div class="gallery-item" data-category="laser" tabindex="0" role="button" aria-label="Zvětšit: Laserové gravírování"><img src="img/gallery/laser-03.jpg" alt="Laserové gravírování" width="1400" height="1120" loading="lazy" decoding="async"><div class="gallery-overlay"><div class="gallery-overlay-tag">Gravírování</div><div class="gallery-overlay-title">Laserové gravírování</div></div></div>
+      <div class="gallery-item" data-category="print" tabindex="0" role="button" aria-label="Zvětšit: Personalizovaná cedule POZOR PES"><img src="img/gallery/print-01.jpg" alt="Personalizovaná cedule POZOR PES" width="828" height="786" loading="lazy" decoding="async"><div class="gallery-overlay"><div class="gallery-overlay-tag">3D Tisk</div><div class="gallery-overlay-title">Personalizovaná cedule POZOR PES</div></div></div>
+      <div class="gallery-item" data-category="print" tabindex="0" role="button" aria-label="Zvětšit: Snapmaker 2.0 A350T — Držák filamentu"><img src="img/gallery/print-02.jpg" alt="Snapmaker 2.0 A350T — Držák filamentu" width="1050" height="1400" loading="lazy" decoding="async"><div class="gallery-overlay"><div class="gallery-overlay-tag">3D Tisk</div><div class="gallery-overlay-title">Snapmaker 2.0 A350T — Držák filamentu</div></div></div>
+      <div class="gallery-item" data-category="print" tabindex="0" role="button" aria-label="Zvětšit: Snapmaker 2.0 A350 — Držák filamentu"><img src="img/gallery/print-03.jpg" alt="Snapmaker 2.0 A350 — Držák filamentu" width="1400" height="1400" loading="lazy" decoding="async"><div class="gallery-overlay"><div class="gallery-overlay-tag">3D Tisk</div><div class="gallery-overlay-title">Snapmaker 2.0 A350 — Držák filamentu</div></div></div>
+      <div class="gallery-item" data-category="print" tabindex="0" role="button" aria-label="Zvětšit: Carl Zeiss Jena Ni 020A — Oprava šroubu posunu"><img src="img/gallery/print-04.jpg" alt="Carl Zeiss Jena Ni 020A — Oprava šroubu posunu" width="1400" height="933" loading="lazy" decoding="async"><div class="gallery-overlay"><div class="gallery-overlay-tag">3D Tisk</div><div class="gallery-overlay-title">Carl Zeiss Jena Ni 020A — Oprava šroubu posunu</div></div></div>
+      <div class="gallery-item" data-category="print" tabindex="0" role="button" aria-label="Zvětšit: Sluneční clona pro Canon RF 18–45 mm"><img src="img/gallery/print-05.jpg" alt="Sluneční clona pro Canon RF 18–45 mm" width="1400" height="1400" loading="lazy" decoding="async"><div class="gallery-overlay"><div class="gallery-overlay-tag">3D Tisk</div><div class="gallery-overlay-title">Sluneční clona pro Canon RF 18–45 mm</div></div></div>
+      <div class="gallery-item" data-category="print" tabindex="0" role="button" aria-label="Zvětšit: Personalizovaná cedule s kočkami"><img src="img/gallery/print-06.jpg" alt="Personalizovaná cedule s kočkami" width="1119" height="840" loading="lazy" decoding="async"><div class="gallery-overlay"><div class="gallery-overlay-tag">3D Tisk</div><div class="gallery-overlay-title">Personalizovaná cedule s kočkami</div></div></div>
+      <div class="gallery-item" data-category="print" tabindex="0" role="button" aria-label="Zvětšit: Svatební monogram L|M do scrapbooku"><img src="img/gallery/print-07.jpg" alt="Svatební monogram L|M do scrapbooku" width="1332" height="1400" loading="lazy" decoding="async"><div class="gallery-overlay"><div class="gallery-overlay-tag">3D Tisk</div><div class="gallery-overlay-title">Svatební monogram L|M do scrapbooku</div></div></div>
+      <div class="gallery-item" data-category="print" tabindex="0" role="button" aria-label="Zvětšit: Krabička na Vánoční ozdoby"><img src="img/gallery/print-08.jpg" alt="Krabička na Vánoční ozdoby" width="960" height="960" loading="lazy" decoding="async"><div class="gallery-overlay"><div class="gallery-overlay-tag">3D Tisk</div><div class="gallery-overlay-title">Krabička na Vánoční ozdoby</div></div></div>
+      <div class="gallery-item" data-category="print" tabindex="0" role="button" aria-label="Zvětšit: Personalizované razítko (emblém) z TPU"><img src="img/gallery/print-09.jpg" alt="Personalizované razítko (emblém) z TPU" width="1125" height="1125" loading="lazy" decoding="async"><div class="gallery-overlay"><div class="gallery-overlay-tag">3D Tisk</div><div class="gallery-overlay-title">Personalizované razítko (emblém) z TPU</div></div></div>
+      <div class="gallery-item" data-category="print" tabindex="0" role="button" aria-label="Zvětšit: Nádoba na vodu se šroubením pro PET láhev"><img src="img/gallery/print-10.jpg" alt="Nádoba na vodu se šroubením pro PET láhev" width="925" height="925" loading="lazy" decoding="async"><div class="gallery-overlay"><div class="gallery-overlay-tag">3D Tisk</div><div class="gallery-overlay-title">Nádoba na vodu se šroubením pro PET láhev</div></div></div>
+      <div class="gallery-item" data-category="print" tabindex="0" role="button" aria-label="Zvětšit: Parkovací cedule — zakázková výroba"><img src="img/gallery/print-11.jpg" alt="Parkovací cedule — zakázková výroba" width="637" height="425" loading="lazy" decoding="async"><div class="gallery-overlay"><div class="gallery-overlay-tag">3D Tisk</div><div class="gallery-overlay-title">Parkovací cedule — zakázková výroba</div></div></div>
+      <div class="gallery-item" data-category="print" tabindex="0" role="button" aria-label="Zvětšit: Držák pro truhlík / květináč"><img src="img/gallery/print-12.png" alt="Držák pro truhlík / květináč" width="683" height="546" loading="lazy" decoding="async"><div class="gallery-overlay"><div class="gallery-overlay-tag">3D Tisk</div><div class="gallery-overlay-title">Držák pro truhlík / květináč</div></div></div>
+    </div>
+    <div class="card reveal" style="text-align:center;margin-top:3rem;border-style:dashed">
+      <h3>Galerii průběžně doplňuji</h3>
+      <p style="max-width:420px;margin:.5rem auto 1.5rem">Reálné fotografie hotových zakázek přidávám průběžně. Ozvěte se mi přímo — ukázky rád pošlu.</p>
       <a href="poptavka.html" class="btn btn-primary">Mám zájem o zakázku</a>
     </div>
   </div>
 </section>
 
-<!-- CTA -->
-<section class="cta-section">
+<section class="section section--tight">
   <div class="container">
-    <div class="cta-box reveal">
-      <h2>Líbí se vám ukázky?</h2>
-      <p>Každý projekt je vytvořen na míru. Pošlete mi poptávku a společně navrhnem řešení pro váš projekt.</p>
-      <div class="cta-buttons">
-        <a href="poptavka.html" class="btn btn-primary btn-lg">Odeslat poptávku</a>
-        <a href="sluzby.html" class="btn btn-secondary btn-lg">Prohlédnout služby</a>
+    <div class="cta-band reveal">
+      <div>
+        <h2>Líbí se vám ukázky?</h2>
+        <p>Každý projekt je vytvořen na míru. Pošlete mi poptávku a společně navrhneme řešení pro váš projekt.</p>
+      </div>
+      <div class="btn-row">
+        <a href="poptavka.html" class="btn btn-primary btn-lg">Odeslat poptávku <svg class="arrow" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a>
+        <a href="sluzby.html" class="btn btn-ghost btn-lg">Prohlédnout služby</a>
       </div>
     </div>
   </div>
 </section>
-
 </main>
-
-<!-- FOOTER -->
-<footer class="footer">
+<footer class="site-footer">
   <div class="container">
     <div class="footer-grid">
       <div class="footer-brand">
-        <a href="index.html" class="footer-logo logo">
-          <img src="img/logo-color.svg" class="logo-img" alt="Print Lab logo">
-          <span class="logo-text"><span class="logo-main" data-cms="site-name">PRINT LAB</span><span class="logo-sub" data-cms="site-subtitle">CAD &amp; 3D PRINTING | ING. MAREK PETSCHENKA</span></span>
-        </a>
-        <p>Profesionální 3D tisk, laserové gravírování a CAD konstrukce na míru.</p>
+        <a href="/" class="footer-logo" aria-label="VectoFab – úvodní stránka"><img src="/img/brand/vectofab-logo.webp" alt="VectoFab" width="457" height="291" loading="lazy" decoding="async"></a>
+        <p>3D tisk, CAD konstrukce, laserové gravírování a MKP analýzy na míru.<br>Kvalita, přesnost a individuální přístup ke každé zakázce.</p>
       </div>
       <div class="footer-col">
-        <h4>Navigace</h4>
-        <ul class="footer-links">
-          <li><a href="index.html"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h14M12 5l7 7-7 7"/></svg>Úvod</a></li>
-          <li><a href="o-mne.html"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h14M12 5l7 7-7 7"/></svg>O mně</a></li>
-          <li><a href="sluzby.html"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h14M12 5l7 7-7 7"/></svg>Služby</a></li>
-          <li><a href="cenik.html"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h14M12 5l7 7-7 7"/></svg>Ceník</a></li>
+        <h2>Navigace</h2>
+        <ul>
+          <li><a href="/">Úvod</a></li>
+          <li><a href="/o-mne.html">O mně</a></li>
+          <li><a href="/sluzby.html">Služby</a></li>
+          <li><a href="/fotogalerie.html">Fotogalerie</a></li>
+          <li><a href="/cenik.html">Ceník</a></li>
+          <li><a href="/poptavka.html">Poptávka</a></li>
         </ul>
       </div>
       <div class="footer-col">
-        <h4>Služby</h4>
-        <ul class="footer-links">
-          <li><a href="sluzby.html#print"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h14M12 5l7 7-7 7"/></svg>3D Tisk FDM</a></li>
-          <li><a href="sluzby.html#laser"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h14M12 5l7 7-7 7"/></svg>Laserové gravírování</a></li>
-          <li><a href="sluzby.html#cad"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h14M12 5l7 7-7 7"/></svg>CAD Konstrukce</a></li>
+        <h2>Služby</h2>
+        <ul>
+          <li><a href="/sluzby.html#print">3D tisk (FDM, FFF)</a></li>
+          <li><a href="/sluzby.html#cad">CAD konstrukce</a></li>
+          <li><a href="/sluzby.html#laser">Laserové gravírování</a></li>
+          <li><a href="/mkp-analyza.html">MKP / FEM analýzy</a></li>
         </ul>
       </div>
       <div class="footer-col">
-        <h4>Kontakt</h4>
-        <div class="footer-contact-item" style="padding:8px 0;"><div class="contact-icon"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07A19.5 19.5 0 0 1 4.69 12 19.79 19.79 0 0 1 1.6 3.49 2 2 0 0 1 3.55 1h3a2 2 0 0 1 2 1.72c.13.96.38 1.9.74 2.81a2 2 0 0 1-.45 2.11L7.91 8.6a16 16 0 0 0 6.09 6.09l.96-.96a2 2 0 0 1 2.11-.45c.91.36 1.85.61 2.81.74A2 2 0 0 1 22 16.92z"/></svg></div><div class="contact-text"><span class="contact-label">Telefon</span><span class="contact-value">+420 603 319 742</span></div></div>
-        <div class="footer-contact-item" style="padding:8px 0;"><div class="contact-icon"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M4 4h16c1.1 0 2 .9 2 2v12c0 1.1-.9 2-2 2H4c-1.1 0-2-.9-2-2V6c0-1.1.9-2 2-2z"/><polyline points="22,6 12,13 2,6"/></svg></div><div class="contact-text"><span class="contact-label">E-mail</span><span class="contact-value"><span data-email-text></span></span></div></div>
+        <h2>Kontakt</h2>
+        <ul class="footer-contact">
+          <li><small>Telefon</small><a href="tel:+420603319742">+420 603 319 742</a></li>
+          <li><small>E-mail</small><a href="/kontakt.html" data-email-link><span data-email-text>napište mi</span></a></li>
+          <li><small>Adresa</small>Věžnice 25, 588 27 Jamné u Jihlavy</li>
+        </ul>
       </div>
     </div>
-    <div class="footer-bottom"><p>&copy; 2026 PRINT LAB — Ing. Marek Petschenka · IČO: 08839204 · <a href="gdpr.html" style="color:var(--text-muted);text-decoration:none;" onmouseover="this.style.color='var(--accent)'" onmouseout="this.style.color='var(--text-muted)'">Zpracování osobních údajů</a></p></div>
+    <div class="footer-bottom">
+      <p>© 2026 VectoFab — Ing. Marek Petschenka · IČO: 08839204 · <a href="/gdpr.html">Zpracování osobních údajů</a></p>
+    </div>
   </div>
 </footer>
-
-<script src="js/main.js?v=7"></script>
-  <script src="js/cms-loader.js?v=6"></script>
+<script src="/js/main.js?v=13" defer></script>
+<script src="/js/cms-loader.js?v=13" defer></script>
 </body>
 </html>

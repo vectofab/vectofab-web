@@ -1,5 +1,5 @@
 /**
- * PRINT LAB — CMS Loader
+ * VectoFab — CMS Loader
  * Načítá data ze settings.json a hero.json
  * a dynamicky aplikuje obsah do všech stránek.
  */
@@ -80,13 +80,6 @@
       });
     }
 
-    // Titulek stránky (tab)
-    if (s.site_name) {
-      const currentTitle = document.title;
-      if (currentTitle.includes('PRINT LAB')) {
-        document.title = currentTitle.replace('PRINT LAB', s.site_name);
-      }
-    }
   }
 
   // ── Aplikuj hero obsah (hero.json) ─────────────────────────
@@ -125,9 +118,10 @@
 
   // ── Popisky kategorií v přehledovém štítku ─────────────────
   const GALLERY_CATEGORY_LABELS = {
-    print: '3D Tisk',
-    laser: 'Gravírování',
-    cad: 'CAD',
+    print: '3D tisk',
+    laser: 'Laserové gravírování',
+    cad: 'CAD konstrukce',
+    mkp: 'MKP analýza',
     ostatni: 'Ostatní'
   };
 
@@ -138,13 +132,16 @@
 
     // Načti manifest galerie (seznam JSON souborů)
     const manifest = await fetchJSON('/data/gallery-manifest.json');
-    if (!manifest || !manifest.files || manifest.files.length === 0) return;
+    if (!manifest || !manifest.files || manifest.files.length === 0) {
+      // statický obsah vygenerovaný při buildu zůstává — jen ho oživíme
+      initGalleryFilters(gallery); initLightbox(gallery); return;
+    }
 
     // Paralelní načtení všech položek najednou (místo jedné za druhou)
     const results = await Promise.all(manifest.files.map(file => fetchJSON('/data/gallery/' + file)));
     const items = results.filter(Boolean);
 
-    if (items.length === 0) return;
+    if (items.length === 0) { initGalleryFilters(gallery); initLightbox(gallery); return; }
 
     // Vyrenderuj galerii — bezpečně přes DOM API (prevence XSS)
     gallery.innerHTML = '';
@@ -155,11 +152,15 @@
       const card = document.createElement('div');
       card.className = 'gallery-item';
       card.dataset.category = category;
+      card.tabIndex = 0;
+      card.setAttribute('role', 'button');
+      card.setAttribute('aria-label', 'Zvětšit: ' + (item.title || 'fotografie'));
 
       const img = document.createElement('img');
       img.src = item.image || '';
       img.alt = item.title || '';
       img.loading = 'lazy';
+      img.decoding = 'async';
 
       const overlay = document.createElement('div');
       overlay.className = 'gallery-overlay';
@@ -204,11 +205,9 @@
         galleryItems.forEach(item => {
           const category = item.dataset.category;
           if (filter === 'all' || category === filter) {
-            item.style.display = '';
-            setTimeout(() => item.style.opacity = '1', 10);
+            item.hidden = false;
           } else {
-            item.style.opacity = '0';
-            setTimeout(() => item.style.display = 'none', 250);
+            item.hidden = true;
           }
         });
       });
@@ -223,6 +222,7 @@
       lb.className = 'lightbox';
       lb.setAttribute('role', 'dialog');
       lb.setAttribute('aria-modal', 'true');
+      lb.setAttribute('aria-label', 'Náhled fotografie');
       lb.innerHTML =
         '<button type="button" class="lightbox-close" aria-label="Zavřít"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><line x1="18" y1="6" x2="6" y2="18"/><line x1="6" y1="6" x2="18" y2="18"/></svg></button>' +
         '<button type="button" class="lightbox-prev" aria-label="Předchozí fotka"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M15 18l-6-6 6-6"/></svg></button>' +
@@ -234,14 +234,15 @@
     const imgEl = lb.querySelector('.lightbox-img');
     const captionEl = lb.querySelector('.lightbox-caption');
     let currentIdx = 0;
+    let lastFocus = null;
 
     function visibleItems() {
-      return Array.from(gallery.querySelectorAll('.gallery-item')).filter(i => i.style.display !== 'none');
+      return Array.from(gallery.querySelectorAll('.gallery-item')).filter(i => !i.hidden);
     }
 
     function show(idx) {
       const items = visibleItems();
-      if (items.length === 0) return;
+      if (items.length === 0) { initGalleryFilters(gallery); initLightbox(gallery); return; }
       currentIdx = (idx + items.length) % items.length;
       const item = items[currentIdx];
       const img = item.querySelector('img');
@@ -253,18 +254,29 @@
 
     function open(idx) {
       show(idx);
+      lastFocus = document.activeElement;
       lb.classList.add('active');
       document.body.style.overflow = 'hidden';
+      lb.querySelector('.lightbox-close').focus();
     }
 
     function close() {
       lb.classList.remove('active');
       document.body.style.overflow = '';
+      if (lastFocus) lastFocus.focus();
     }
 
     gallery.addEventListener('click', (e) => {
       const item = e.target.closest('.gallery-item');
       if (!item) return;
+      const idx = visibleItems().indexOf(item);
+      if (idx !== -1) open(idx);
+    });
+    gallery.addEventListener('keydown', (e) => {
+      if (e.key !== 'Enter' && e.key !== ' ') return;
+      const item = e.target.closest('.gallery-item');
+      if (!item) return;
+      e.preventDefault();
       const idx = visibleItems().indexOf(item);
       if (idx !== -1) open(idx);
     });
@@ -283,12 +295,7 @@
   }
 
   // ── Ceník — vzhled štítku typu materiálu ───────────────────
-  const CENIK_TYPE_STYLES = {
-    standard:   { label: 'Standard',   style: 'background:var(--blue-subtle);color:var(--blue);border:1px solid rgba(59,130,246,0.2);' },
-    technicky:  { label: 'Technický',  style: 'background:var(--accent-subtle);color:var(--accent);border:1px solid var(--accent-border);' },
-    flexibilni: { label: 'Flexibilní', style: 'background:rgba(16,185,129,0.1);color:var(--success);border:1px solid rgba(16,185,129,0.3);' }
-  };
-  const BADGE_BASE = 'padding:3px 10px;border-radius:999px;font-size:0.7rem;font-weight:600;';
+  const CENIK_TYPE_LABELS = { standard: 'Standard', technicky: 'Technický', flexibilni: 'Flexibilní' };
 
   function buildCenikRow(item, lastColValue) {
     const tr = document.createElement('tr');
@@ -300,11 +307,10 @@
     tdName.appendChild(name);
 
     const tdType = document.createElement('td');
-    const typeInfo = CENIK_TYPE_STYLES[item.type] || CENIK_TYPE_STYLES.standard;
+    const typeKey = CENIK_TYPE_LABELS[item.type] ? item.type : 'standard';
     const type = document.createElement('span');
-    type.className = 'material-type';
-    type.setAttribute('style', BADGE_BASE + typeInfo.style);
-    type.textContent = typeInfo.label;
+    type.className = 'material-type is-' + typeKey;
+    type.textContent = CENIK_TYPE_LABELS[typeKey];
     tdType.appendChild(type);
 
     const tdPrice = document.createElement('td');
@@ -318,7 +324,6 @@
     tdPrice.appendChild(priceUnit);
 
     const tdLast = document.createElement('td');
-    tdLast.setAttribute('style', 'font-size:0.8rem;color:var(--text-muted);');
     tdLast.textContent = lastColValue || '';
 
     tr.appendChild(tdName);
@@ -376,13 +381,18 @@
     function calculate() {
       const item = items[Number(materialSelect.value)];
       const hours = parseFloat(hoursInput.value);
+      resultEl.textContent = '';
       if (!item || !hours || hours <= 0) {
-        resultEl.innerHTML = 'Zadejte odhadovanou dobu tisku v hodinách.';
+        resultEl.textContent = 'Zadejte odhadovanou dobu tisku v hodinách.';
         return;
       }
       const price = Math.round(item.price_from * hours);
-      resultEl.innerHTML = 'Orientační cena materiálu <strong>' + item.name + '</strong> na ' + hours + ' h tisku: ' +
-        '<span class="calc-price">od ' + price.toLocaleString('cs-CZ') + ' Kč</span>';
+      const strong = document.createElement('strong');
+      strong.textContent = item.name;
+      const val = document.createElement('span');
+      val.className = 'calc-price';
+      val.textContent = 'od ' + price.toLocaleString('cs-CZ') + ' Kč';
+      resultEl.append('Orientační cena materiálu ', strong, ' na ' + hours.toLocaleString('cs-CZ') + ' h tisku: ', val);
     }
 
     materialSelect.addEventListener('change', calculate);
@@ -505,8 +515,7 @@
     });
     grid.appendChild(fragment);
 
-    section.style.display = '';
-    section.classList.add('visible');
+    section.hidden = false;
   }
 
   // ── Inicializace při DOM ready ─────────────────────────────

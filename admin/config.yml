@@ -1,5 +1,5 @@
 # ============================================
-#   PRINT LAB — Decap CMS konfigurace
+#   VectoFab — Decap CMS konfigurace
 #   Správa obsahu webu přes GUI rozhraní
 # ============================================
 
@@ -43,12 +43,12 @@ collections:
           - label: "Název firmy"
             name: site_name
             widget: string
-            default: "PRINT LAB"
+            default: "VectoFab"
 
           - label: "Podtitul firmy"
             name: site_subtitle
             widget: string
-            default: "CAD & 3D Printing"
+            default: "Konstrukce, simulace a digitální výroba"
 
           - label: "Jméno majitele"
             name: owner_name
@@ -60,10 +60,10 @@ collections:
             name: contact
             widget: object
             fields:
-              - { label: "Telefon", name: phone, widget: string, default: "+420 777 123 456" }
-              - { label: "Email", name: email, widget: string, default: "info@printlab.cz" }
-              - { label: "Adresa — ulice", name: address_street, widget: string, default: "Věžnice 123" }
-              - { label: "Adresa — město", name: address_city, widget: string, default: "588 12 Věžnice u Jihlavy" }
+              - { label: "Telefon", name: phone, widget: string, default: "" }
+              - { label: "Email", name: email, widget: string, default: "" }
+              - { label: "Adresa — ulice", name: address_street, widget: string, default: "" }
+              - { label: "Adresa — město", name: address_city, widget: string, default: "" }
               - { label: "IČO", name: ico, widget: string, required: false }
               - { label: "DIČ", name: dic, widget: string, required: false }
 
@@ -83,21 +83,12 @@ collections:
         file: "data/hero.json"
         format: json
         fields:
-          - { label: "Hlavní nadpis (řádek 1)", name: headline1, widget: string, default: "Od nápadu" }
-          - { label: "Hlavní nadpis (řádek 2 — zvýrazněný)", name: headline2, widget: string, default: "k hotovému výrobku" }
-          - { label: "Popis pod nadpisem", name: description, widget: text, default: "Profesionální 3D tisk, laserové gravírování a CAD konstrukce na míru." }
-          - { label: "Text tlačítka (hlavní)", name: cta_primary, widget: string, default: "Poptávka zdarma" }
+          - { label: "Hlavní nadpis (řádek 1)", name: headline1, widget: string, default: "Konstrukce, simulace a výroba" }
+          - { label: "Hlavní nadpis (řádek 2 — zvýrazněný)", name: headline2, widget: string, default: "technických dílů" }
+          - { label: "Popis pod nadpisem", name: description, widget: text, default: "" }
+          - { label: "Text tlačítka (hlavní)", name: cta_primary, widget: string, default: "Poptat projekt" }
           - { label: "Text tlačítka (vedlejší)", name: cta_secondary, widget: string, default: "Prohlédnout služby" }
-          - { label: "Hero obrázek / pozadí", name: hero_image, widget: image, required: false, hint: "Volitelný obrázek v pozadí hero sekce (1920×1080px)" }
 
-          # Statistiky
-          - label: "📊 Statistiky"
-            name: stats
-            widget: list
-            max: 4
-            fields:
-              - { label: "Číslo / Hodnota", name: value, widget: string }
-              - { label: "Popisek", name: label, widget: string }
 
   # ──────────────────────────────────────────
   #   2. GALERIE PRACÍ
@@ -119,7 +110,8 @@ collections:
         options:
           - { label: "3D Tisk", value: "print" }
           - { label: "Laserové gravírování", value: "laser" }
-          - { label: "CAD modelování", value: "cad" }
+          - { label: "CAD konstrukce", value: "cad" }
+          - { label: "MKP analýza", value: "mkp" }
           - { label: "Ostatní", value: "ostatni" }
       - { label: "Popis projektu", name: description, widget: text, required: false }
       - { label: "Datum", name: date, widget: datetime, required: false }
@@ -151,6 +143,7 @@ collections:
                   - { label: "3D Tisk", value: "3D Tisk" }
                   - { label: "Laserové gravírování", value: "Gravírování" }
                   - { label: "CAD konstrukce", value: "CAD" }
+                  - { label: "MKP analýza", value: "MKP" }
                   - { label: "Ostatní", value: "Ostatní" }
               - { label: "Text recenze", name: text, widget: text }
 

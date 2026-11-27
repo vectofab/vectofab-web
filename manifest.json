@@ -1,22 +1,28 @@
 {
-  "name": "PRINT LAB — Ing. Marek Petschenka",
-  "short_name": "PRINT LAB",
-  "description": "Zakázkový 3D tisk, laserové gravírování a CAD konstrukce. Věžnice u Jihlavy.",
+  "name": "VectoFab – konstrukce, simulace a digitální výroba",
+  "short_name": "VectoFab",
+  "description": "CAD konstrukce, MKP/FEM analýzy, 3D tisk a laserové gravírování.",
   "start_url": "/",
   "display": "standalone",
-  "background_color": "#0a0a0f",
-  "theme_color": "#f97316",
+  "background_color": "#0d0f12",
+  "theme_color": "#0d0f12",
   "lang": "cs",
   "icons": [
     {
-      "src": "data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 192 192'><rect width='192' height='192' rx='48' fill='%23f97316'/><text x='50%' y='55%' dominant-baseline='middle' text-anchor='middle' font-family='sans-serif' font-weight='800' font-size='84' fill='white'>PL</text></svg>",
+      "src": "/img/brand/icon-192.png",
       "sizes": "192x192",
-      "type": "image/svg+xml"
+      "type": "image/png"
     },
     {
-      "src": "data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 512 512'><rect width='512' height='512' rx='128' fill='%23f97316'/><text x='50%' y='55%' dominant-baseline='middle' text-anchor='middle' font-family='sans-serif' font-weight='800' font-size='224' fill='white'>PL</text></svg>",
+      "src": "/img/brand/icon-512.png",
       "sizes": "512x512",
-      "type": "image/svg+xml"
+      "type": "image/png"
+    },
+    {
+      "src": "/img/brand/icon-maskable-512.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "maskable"
     }
   ]
 }

@@ -1,8 +1,5 @@
 User-agent: *
 Disallow: /admin/
-Disallow: /data/
-Disallow: /.claude/
-
-Allow: /
+Disallow: /tools/
 
 Sitemap: https://print-lab.netlify.app/sitemap.xml

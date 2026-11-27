@@ -1,25 +1,42 @@
 # ============================================
-#   PRINT LAB — Netlify konfigurace
+#   VectoFab — Netlify konfigurace
 # ============================================
 
 [build]
   publish = "."
+  # Regeneruje seznam položek galerie (data/gallery-manifest.json),
+  # aby se zobrazily i položky přidané přes administraci. Node je v build image Netlify.
+  command = "node tools/gallery-manifest.mjs"
 
-# Přesměrování — admin panel
+# ---- Admin panel ----
 [[redirects]]
   from = "/admin"
   to = "/admin/index.html"
   status = 200
 
+# Původní URL (o-mne, fotogalerie, gdpr) zůstaly zachovány – SEO přesměrování nejsou potřeba.
+
+# ---- Příprava na vlastní doménu ----
+# Po připojení domény v Netlify (Domain management → nastavit jako Primary domain)
+# Netlify sám přesměruje *.netlify.app na primární doménu. Pokud je potřeba explicitně
+# (např. přechod ze staré domény), odkomentujte a upravte:
+# [[redirects]]
+#   from = "https://print-lab.netlify.app/*"
+#   to = "https://www.vectofab.cz/:splat"
+#   status = 301
+#   force = true
+# Poté: SITE_URL v tools/site.config.mjs → nová doména, spustit `node tools/build.mjs`.
+
 # ---- Bezpečnostní hlavičky (všechny stránky) ----
+# CSP pro veřejné stránky je v <meta http-equiv> v každé stránce (generuje tools/partials.mjs),
+# aby nekolidovala s administrací (Decap CMS potřebuje vlastní pravidla).
 [[headers]]
   for = "/*"
   [headers.values]
     X-Frame-Options = "DENY"
     X-Content-Type-Options = "nosniff"
-    X-XSS-Protection = "1; mode=block"
     Referrer-Policy = "strict-origin-when-cross-origin"
-    Permissions-Policy = "camera=(), microphone=(), geolocation=(), payment=()"
+    Permissions-Policy = "camera=(), microphone=(), geolocation=(), payment=(), interest-cohort=()"
     Strict-Transport-Security = "max-age=31536000; includeSubDomains; preload"
     Content-Security-Policy = "frame-ancestors 'none'"
 
@@ -30,7 +47,20 @@
     X-Robots-Tag = "noindex, nofollow"
     Cache-Control = "no-store, no-cache, must-revalidate"
 
+# ---- Interní nástroje a data neindexovat ----
+[[headers]]
+  for = "/tools/*"
+  [headers.values]
+    X-Robots-Tag = "noindex, nofollow"
+
+[[headers]]
+  for = "/data/*"
+  [headers.values]
+    X-Robots-Tag = "noindex"
+    Cache-Control = "public, max-age=0, must-revalidate"
+
 # ---- Cache-Control pro statické soubory ----
+# CSS/JS se verzují parametrem ?v= (ASSET_VERSION v tools/site.config.mjs)
 [[headers]]
   for = "/css/*"
   [headers.values]
@@ -38,6 +68,11 @@
 
 [[headers]]
   for = "/js/*"
+  [headers.values]
+    Cache-Control = "public, max-age=31536000, immutable"
+
+[[headers]]
+  for = "/fonts/*"
   [headers.values]
     Cache-Control = "public, max-age=31536000, immutable"
 

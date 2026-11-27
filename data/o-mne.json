@@ -1,17 +1,18 @@
 {
-  "photo": "img/foto_omne_nobg.png",
+  "photo": "img/foto_omne_nobg.webp",
   "name": "Ing. Marek Petschenka",
   "title": "Aplikovaná technika pro průmyslovou praxi",
   "bio": [
     "Jmenuji se Marek, jsem vystudovaný inženýr v oboru Aplikovaná technika pro průmyslovou praxi. V rámci obou diplomových prací jsem využíval technologie 3D tisku, což odstartovalo moji cestu od teorie k vlastní zakázkové výrobě.",
-    "Specializuji se na FDM/FFF tisk, tvorbu 3D modelů, technických výkresů a dokumentací v CAD prostředí. Pracuji na zakázkách všech velikostí, od drobných předmětů po komponenty technického vybavení.",
-    "Cílem je být pro klienty nejen výrobcem, ale partnerem v celém procesu — od prvotní myšlenky přes konstrukční návrh až po finální výrobek."
+    "Specializuji se na FDM/FFF tisk, tvorbu 3D modelů, technických výkresů a dokumentací v CAD prostředí. Pracuji na zakázkách všech velikostí, od drobných předmětů po komponenty technického vybavení. Navrhované díly ověřuji také MKP/FEM analýzami – pevnostní analýze jsem se věnoval i v diplomové práci.",
+    "Cílem je být pro klienty nejen výrobcem, ale partnerem v celém procesu — od prvotní myšlenky přes konstrukční návrh a MKP ověření až po finální výrobek."
   ],
   "skills": [
     "Fusion 360",
     "ZW CAD Professional",
     "FDM tisk",
     "Laserové gravírování",
+    "MKP / FEM analýzy",
     "3D modelování",
     "Technické výkresy",
     "Prototypování",
@@ -38,6 +39,6 @@
     { "year": "Upgrade č.2", "title": "Snapmaker 2.0 A350T — Dual Extrusion Module", "desc": "Možnost duálního tisku (2 barvy), podpora vysokoteplotních materiálů (až 300 °C), výkonný převodový systém pro vyšší přesnost tisku." },
     { "year": "Upgrade č.3", "title": "Snapmaker 2.0 A350T — Laser 1064 nm", "desc": "Rozšíření schopností laserového gravírování na více materiálů." },
 
-    { "category": "", "year": "Budoucnost", "title": "Neustálé rozšiřování možností", "desc": "Plánuji rozšiřovat park strojů a škálu materiálů. Cílem je být kompletním vývojovým partnerem od prvního nákresu až po sériovou výrobu." }
+    { "category": "", "year": "Budoucnost", "title": "Neustálé rozšiřování možností", "desc": "Plánuji rozšiřovat park strojů a škálu materiálů. Cílem je být kompletním vývojovým partnerem od prvního nákresu přes MKP ověření až po sériovou výrobu." }
   ]
 }
