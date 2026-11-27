@@ -4,7 +4,7 @@
 //    node tools/build.mjs
 //  (nebo jednorázově: SITE_URL=https://www.vectofab.cz node tools/build.mjs)
 // =========================================================
-export const SITE_URL = (process.env.SITE_URL || 'https://print-lab.netlify.app').replace(/\/$/, '');
+export const SITE_URL = (process.env.SITE_URL || 'https://vectofab.netlify.app').replace(/\/$/, '');
 
 export const BRAND = {
   name: 'VectoFab',

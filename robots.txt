@@ -2,4 +2,4 @@ User-agent: *
 Disallow: /admin/
 Disallow: /tools/
 
-Sitemap: https://print-lab.netlify.app/sitemap.xml
+Sitemap: https://vectofab.netlify.app/sitemap.xml

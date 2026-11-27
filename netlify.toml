@@ -21,7 +21,7 @@
 # Netlify sám přesměruje *.netlify.app na primární doménu. Pokud je potřeba explicitně
 # (např. přechod ze staré domény), odkomentujte a upravte:
 # [[redirects]]
-#   from = "https://print-lab.netlify.app/*"
+#   from = "https://vectofab.netlify.app/*"
 #   to = "https://www.vectofab.cz/:splat"
 #   status = 301
 #   force = true
