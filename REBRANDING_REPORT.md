@@ -4,6 +4,11 @@ Datum: 26. 11. 2026 · Větev: `claude/printlab-vectofab-rebranding-7042bb` · Z
 
 > **Nic nebylo nasazeno ani pushnuto.** Merge do `main`, push a nasazení na Netlify jsou rozhodnutím majitele (viz kap. G).
 > Rollback: `git checkout backup/pre-vectofab-2026-11-26` nebo nemergovat větev.
+## Revize 10 – nová adresa webu (27. 11. 2026)
+
+- Web na Netlify byl přejmenován, print-lab.netlify.app už neexistuje. `SITE_URL` je teď https://vectofab.netlify.app (canonical, OG, sitemap, robots, šablona přesměrování v `netlify.toml`).
+- PASS: na živém webu ověřené canonical, og:url, og:image, sitemap a robots.
+
 ## Revize 9 – úpravy dle CMO (27. 11. 2026)
 
 - Štítek v hero: „CAD · 3D tisk · Laser · MKP simulace“ (bez slova „Dostupný“).
