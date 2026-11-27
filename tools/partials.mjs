@@ -74,7 +74,7 @@ export function header(active) {
   <div class="container header-inner">
     <a href="/" class="brand" aria-label="VectoFab – úvodní stránka">
       ${SYMBOL}
-      <span class="brand-text">${WORDMARK}<span class="brand-sub" data-cms="site-subtitle">CAD &amp; 3D PRINTING | ING. MAREK PETSCHENKA</span></span>
+      <span class="brand-text">${WORDMARK}<span class="brand-sub" data-cms="site-subtitle">ING. MAREK PETSCHENKA | ENGINEERING &amp; PROTOTYPING</span></span>
     </a>
     <button class="nav-toggle" type="button" aria-expanded="false" aria-controls="hlavni-navigace" aria-label="Otevřít menu"><span></span></button>
     <nav class="nav" id="hlavni-navigace" aria-label="Hlavní navigace">

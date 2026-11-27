@@ -4,6 +4,14 @@ Datum: 26. 11. 2026 · Větev: `claude/printlab-vectofab-rebranding-7042bb` · Z
 
 > **Nic nebylo nasazeno ani pushnuto.** Merge do `main`, push a nasazení na Netlify jsou rozhodnutím majitele (viz kap. G).
 > Rollback: `git checkout backup/pre-vectofab-2026-11-26` nebo nemergovat větev.
+## Revize 9 – úpravy dle CMO (27. 11. 2026)
+
+- Štítek v hero: „CAD · 3D tisk · Laser · MKP simulace“ (bez slova „Dostupný“).
+- Podtitul v hlavičce: „ING. MAREK PETSCHENKA | ENGINEERING & PROTOTYPING“ (šablona i `data/settings.json`).
+- Hlavní tlačítko: „Nezávazná poptávka →“ bez ikony telefonu, odkaz na `poptavka.html` (na úvodu formulář není, kotva `#poptavka` by nikam nevedla).
+- 3. statistika: „CoreXY · FDM 3D tisk (600 mm/s)“ (Flashforge AD5X).
+- `ASSET_VERSION` 14. PASS: 375 a 1280 px bez přetečení, štítek na mobilu na jednom řádku.
+
 ## Revize 8 – hero grafika (27. 11. 2026)
 
 - 4 karty (1 služba = 1 karta): 3D tisk až 600 mm/s · CAD Fusion 360 · ZW CAD · Gravírování 340 × 340 mm · MKP Napětí · deformace; středy karet přesně na kružnici v úhlech 45/135/225/315°.

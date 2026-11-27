@@ -30,17 +30,17 @@ export default function () {
   <div class="hero-orbs" aria-hidden="true"><span class="hero-orb hero-orb-1"></span><span class="hero-orb hero-orb-2"></span><span class="hero-orb hero-orb-3"></span></div>
   <div class="container hero-inner">
     <div class="hero-text">
-      <div class="hero-badge"><span class="badge-dot"></span>Dostupný 3D tisk, CAD, laserové gravírování &amp; MKP analýzy</div>
+      <div class="hero-badge"><span class="badge-dot"></span><span class="nowrap">CAD</span><span class="badge-sep" aria-hidden="true">·</span><span class="nowrap">3D tisk</span><span class="badge-sep" aria-hidden="true">·</span><span class="nowrap">Laser</span><span class="badge-sep" aria-hidden="true">·</span><span class="nowrap">MKP simulace</span></div>
       <h1><span class="hero-line" data-cms="hero-headline1">Od nápadu</span> <span class="gradient-text" data-cms="hero-headline2">k hotovému výrobku</span></h1>
       <p class="hero-lead" data-cms="hero-description">3D tisk, CAD konstrukce, laserové gravírování a MKP analýzy na míru. Rychle, přesně s osobním přístupem.</p>
       <div class="btn-row">
-        <a href="poptavka.html" class="btn btn-primary btn-lg">${icon('phone')}<span data-cms="cta-primary">Poptávka zdarma</span></a>
+        <a href="poptavka.html" class="btn btn-primary btn-lg"><span data-cms="cta-primary">Nezávazná poptávka</span> ${arrow()}</a>
         <a href="sluzby.html" class="btn btn-ghost btn-lg"><span data-cms="cta-secondary">Prohlédnout služby</span> ${arrow()}</a>
       </div>
       <dl class="hero-facts">
         <div class="hero-fact"><dd class="hero-stat-num"><span data-counter data-target="7" data-suffix="+">7+</span></dd><dt>Let zkušeností</dt></div>
         <div class="hero-fact"><dd class="hero-stat-num">100%</dd><dt>Spokojenost zákazníků</dt></div>
-        <div class="hero-fact"><dd class="hero-stat-num">2×</dd><dt>FDM 3D tiskárny</dt></div>
+        <div class="hero-fact"><dd class="hero-stat-num">CoreXY</dd><dt>FDM 3D tisk (600 mm/s)</dt></div>
       </dl>
     </div>
     <div class="hero-visual">

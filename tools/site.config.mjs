@@ -23,4 +23,4 @@ export const BRAND = {
 };
 
 // Verze assetů (cache busting) — zvýšit při změně CSS/JS
-export const ASSET_VERSION = '13';
+export const ASSET_VERSION = '14';
