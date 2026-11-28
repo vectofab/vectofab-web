@@ -34,6 +34,9 @@ F = [P([(AX+INN,TOP),(AX+OUT,TOP),(R(82),82),(A2(82),82),(AX+G,yA),(AX+G,yk)]),
      P([(L2_(131),131),(R(131),131),(AX+19,BOT),(AX+G,BOT),(AX+G,yC)])]
 # verze pro 3D tisk: tryska jako plný obdélník (šířka BW, mezera k F/modré = G - BW/2)
 BW = 6
+PGAP = 6                                   # viditelná mezera tryska ↔ modrá / F v tiskové verzi
+SHIFT_F = PGAP - (G - BW/2)                # F se odsune doprava
+SHIFT_B = SHIFT_F + 1.3                    # modrá doleva (+ polovina obrysu 2.6)
 nozzle = "M%g 36H%g V264H%gZ" % (AX - BW/2, AX + BW/2, AX - BW/2)
 spindle = "M%g 36Q%g 150 %g 264Q%g 150 %g 36Z" % (AX, AX+4.5, AX, AX-4.5, AX)
 # --- wordmark ---
@@ -62,12 +65,16 @@ def svg(vb, w, h, body, title):
 '''
 def symbol(light, printv=False):
     white = "#1B1E23" if light else "#F4F5F7"
+    tb = f' transform="translate({-SHIFT_B:g} 0)"' if printv else ''
+    tf = f' transform="translate({SHIFT_F:g} 0)"' if printv else ''
     return f'''<g class="vf-symbol">
+  <g{tb}>
   <path d="{blue}" fill="url(#vfFill)"/>
   <path d="{mesh}" fill="none" stroke="url(#vfEdge)" stroke-width="1.4" stroke-linecap="round"/>
   <path d="{blue}" fill="none" stroke="url(#vfEdge)" stroke-width="2.6" stroke-linejoin="round"/>
+  </g>
   <path d="{nozzle if printv else spindle}" fill="{'#E8802A' if printv else 'url(#vfBlade)'}"/>
-  <path d="{' '.join(F)}" fill="{white}"/>
+  <path d="{' '.join(F)}" fill="{white}"{tf}/>
 </g>'''
 def word(light):
     white = "#1B1E23" if light else "#F4F5F7"
