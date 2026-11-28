@@ -32,6 +32,9 @@ yA = TOP + (INN + 30 - G) / K; yC = TOP + (INN + 45 - G) / K
 F = [P([(AX+INN,TOP),(AX+OUT,TOP),(R(82),82),(A2(82),82),(AX+G,yA),(AX+G,yk)]),
      P([(L2_(92),92),(R(92),92),(R(118),118),(L2_(118),118)]),
      P([(L2_(131),131),(R(131),131),(AX+19,BOT),(AX+G,BOT),(AX+G,yC)])]
+# verze pro 3D tisk: tryska jako plný obdélník (šířka BW, mezera k F/modré = G - BW/2)
+BW = 6
+nozzle = "M%g 36H%g V264H%gZ" % (AX - BW/2, AX + BW/2, AX - BW/2)
 spindle = "M%g 36Q%g 150 %g 264Q%g 150 %g 36Z" % (AX, AX+4.5, AX, AX-4.5, AX)
 # --- wordmark ---
 W = {
@@ -57,13 +60,13 @@ def svg(vb, w, h, body, title):
 {body}
 </svg>
 '''
-def symbol(light):
+def symbol(light, printv=False):
     white = "#1B1E23" if light else "#F4F5F7"
     return f'''<g class="vf-symbol">
   <path d="{blue}" fill="url(#vfFill)"/>
   <path d="{mesh}" fill="none" stroke="url(#vfEdge)" stroke-width="1.4" stroke-linecap="round"/>
   <path d="{blue}" fill="none" stroke="url(#vfEdge)" stroke-width="2.6" stroke-linejoin="round"/>
-  <path d="{spindle}" fill="url(#vfBlade)"/>
+  <path d="{nozzle if printv else spindle}" fill="{'#E8802A' if printv else 'url(#vfBlade)'}"/>
   <path d="{' '.join(F)}" fill="{white}"/>
 </g>'''
 def word(light):
@@ -76,6 +79,8 @@ files = {
  "vectofab-logo.svg": svg("28 30 470 298", 470, 298, symbol(0)+"\n"+word(0), "VectoFab"),
  "vectofab-logo-light.svg": svg("28 30 470 298", 470, 298, symbol(1)+"\n"+word(1), "VectoFab"),
  "vectofab-symbol.svg": svg("105 30 316 240", 316, 242, symbol(0), "VectoFab"),
+ "vectofab-logo-3dtisk.svg": svg("28 30 470 298", 470, 298, symbol(0, True)+"\n"+word(0), "VectoFab – verze pro 3D tisk"),
+ "vectofab-symbol-3dtisk.svg": svg("105 30 316 240", 316, 242, symbol(0, True), "VectoFab – verze pro 3D tisk"),
  "vectofab-wordmark.svg": svg("32 280 460 44", 460, 44, word(0), "VectoFab"),
 }
 for n, s in files.items():
