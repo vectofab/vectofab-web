@@ -4,6 +4,15 @@ Datum: 26. 11. 2026 · Větev: `claude/printlab-vectofab-rebranding-7042bb` · Z
 
 > **Nic nebylo nasazeno ani pushnuto.** Merge do `main`, push a nasazení na Netlify jsou rozhodnutím majitele (viz kap. G).
 > Rollback: `git checkout backup/pre-vectofab-2026-11-26` nebo nemergovat větev.
+## Revize 13 – GitHub a kontrola e-mailů (28. 11. 2026)
+- GitHub `vectofab/vectofab-web`: popis „Web VectoFab – CAD konstrukce, MKP simulace, 3D tisk a laserové gravírování“, web https://vectofab.cz.
+- Lokální `origin` přepnut na `https://github.com/vectofab/vectofab-web.git` (ověřeno `git ls-remote`).
+- Web: viditelný kontakt všude `info@vectofab.cz` (skládá `js/main.js`); v kódu žádný gmail ani print-lab. Web3Forms `cc` = petschenkamara@seznam.cz (záměrně).
+- MX vectofab.cz → Seznam Email Profi (schránka info@ existuje na úrovni DNS).
+- Netlify formuláře: info@vectofab.cz (všechny formuláře) + gmail a seznam (poptávka) – beze změny.
+- Netlify upozornění na nasazení: stále jen cadprintlab.25@gmail.com – nepřepnuto.
+- Web3Forms (příjemce kontaktního formuláře) nelze ověřit bez přihlášení k účtu.
+
 ## Revize 12 – kontrola Netlify / GitHub (27. 11. 2026)
 
 - Netlify: tým „VECTOFAB | Ing. Marek Petschenka“, projekt vectofab, primární doména vectofab.cz, www → primární, Let’s Encrypt do 25. 2. 2027, Identity jen na pozvánku, žádné proměnné prostředí, produkční větev main.
