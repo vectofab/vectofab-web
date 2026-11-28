@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="32 280 460 44" width="460" height="44" role="img" aria-labelledby="t">
+<title id="t">VectoFab</title>
+<defs>
+  <linearGradient id="vfEdge" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#66CDEF"/><stop offset="1" stop-color="#3A8EE6"/></linearGradient>
+  <linearGradient id="vfFill" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#285A6C"/><stop offset="1" stop-color="#24597C"/></linearGradient>
+  <linearGradient id="vfBlade" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#E8802A" stop-opacity=".2"/><stop offset=".12" stop-color="#E8802A"/><stop offset=".88" stop-color="#E8802A"/><stop offset="1" stop-color="#E8802A" stop-opacity=".2"/></linearGradient>
+</defs>
+<g class="vf-wordmark">
+  <path d="M38 284H50L66 309L82 284H94L72 320H60Z M108 284H149V291H117V298H143V305H117V313H150V320H108Z M174 284H204V291H178Q176 291 176 293V311Q176 313 178 313H205V320H174Q167 320 167 313V291Q167 284 174 284Z M219 284H260V291H243V320H235V291H219Z M279 284H308Q315 284 315 291V313Q315 320 308 320H279Q272 320 272 313V291Q272 284 279 284ZM283 291Q281 291 281 293V311Q281 313 283 313H304Q306 313 306 311V293Q306 291 304 291Z" fill="#F4F5F7" fill-rule="evenodd"/>
+  <path d="M332 284H372V291H341V298H367V305H341V320H332Z M377 320L399 284H410L429 320H419L415 313H390L386 320ZM404.5 293L397 305H412Z M442 284H474Q484 284 484 292V294Q484 298 480 300Q488 302 488 309V312Q488 320 478 320H442ZM451 291V297H473Q475 297 475 295V293Q475 291 473 291ZM451 305V313H477Q479 313 479 311V307Q479 305 477 305Z" fill="#E8802A" fill-rule="evenodd"/>
+</g>
+</svg>
