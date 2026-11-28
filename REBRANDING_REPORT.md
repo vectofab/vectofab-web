@@ -10,7 +10,7 @@ Datum: 26. 11. 2026 · Větev: `claude/printlab-vectofab-rebranding-7042bb` · Z
 - Web: viditelný kontakt všude `info@vectofab.cz` (skládá `js/main.js`); v kódu žádný gmail ani print-lab. Web3Forms `cc` = petschenkamara@seznam.cz (záměrně).
 - MX vectofab.cz → Seznam Email Profi (schránka info@ existuje na úrovni DNS).
 - Netlify formuláře: info@vectofab.cz (všechny formuláře) + gmail a seznam (poptávka) – beze změny.
-- Netlify upozornění na nasazení (deploy request pending/accepted/rejected): přepnuto z cadprintlab.25@gmail.com na info@vectofab.cz (ověřeno po obnovení stránky). Upozornění „Deploy succeeded/failed“ nastavené není.
+- Netlify upozornění na nasazení (deploy request pending/accepted/rejected): přepnuto z cadprintlab.25@gmail.com na info@vectofab.cz (ověřeno po obnovení stránky). Upozornění „Deploy succeeded/failed“ nastavené není – v Netlify je e-mail spouštěný nasazením jen v tarifu Pro ($20/měs.), proto nepřidáno.
 - Web3Forms (příjemce kontaktního formuláře) nelze ověřit bez přihlášení k účtu.
 
 ## Revize 12 – kontrola Netlify / GitHub (27. 11. 2026)
