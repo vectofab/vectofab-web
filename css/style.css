@@ -994,3 +994,27 @@ body { background: var(--bg); color: var(--text); }
 .badge-sep { margin-inline: 0.55em; opacity: 0.55; }
 .hero-badge .nowrap { white-space: nowrap; }
 @media (max-width: 480px) { .badge-sep { margin-inline: 0.35em; } .hero-badge { letter-spacing: 0.06em; } }
+
+/* =========================================================
+   Revize 14 – čitelnost na telefonech, tabletech a PC
+   ========================================================= */
+/* minimální velikost drobných popisků 12 px (dříve 9–11,5 px) */
+.brand-sub, .eyebrow, .tag, .rebrand-tag, .hero-fact dt, .hero-3d-card .card-label, .fem-figure figcaption,
+.card-badge, .workflow .phase, .data-table th, .pricing-table th, .material-type, .gallery-overlay-tag,
+.work-item figcaption span, .form legend, .file-upload-hint, .contact-row small, .kpi dt, .timeline-category,
+.review-service, .footer-col h2, .footer-contact small { font-size: 0.75rem; }
+.brand-sub { letter-spacing: 0.04em; }
+.calc-disclaimer { font-size: 0.85rem; }
+/* dlouhé řádky na širokých obrazovkách: max. ~75 znaků */
+.rebrand-bar p, .notice > p, .notice > div, .calc-disclaimer, .pricing-block > .muted { max-width: 75ch; }
+/* telefony: podtitulek značky se do hlavičky nevejde (přetékal o 31 px při 390 px) */
+@media (max-width: 600px) { .brand-sub { display: none !important; } }
+/* telefony: větší dotykové plochy */
+@media (max-width: 767px) {
+  .footer-col ul { gap: 0.15rem; }
+  .footer-col a, .footer-contact a { display: inline-block; padding-block: 0.5rem; }
+  .breadcrumb a { display: inline-block; padding-block: 0.6rem; }
+  .breadcrumb { margin-bottom: 0.75rem; }
+  .check { grid-template-columns: 24px 1fr; }
+  .check input { width: 22px; height: 22px; margin-top: 0; }
+}

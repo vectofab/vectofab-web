@@ -4,6 +4,14 @@ Datum: 26. 11. 2026 · Větev: `claude/printlab-vectofab-rebranding-7042bb` · Z
 
 > **Nic nebylo nasazeno ani pushnuto.** Merge do `main`, push a nasazení na Netlify jsou rozhodnutím majitele (viz kap. G).
 > Rollback: `git checkout backup/pre-vectofab-2026-11-26` nebo nemergovat větev.
+## Revize 14 – čitelnost na všech zařízeních (21. 12. 2026)
+Audit všech 10 stránek při šířkách 320–1920 px (telefony 320/360/375/390/414/430, tablety 600/768/820/1024, PC 1280/1440/1920).
+- Opraveno: hlavička přetékala o 31 px při 381–440 px (iPhone 12–15, 390 px) kvůli podtitulku značky – podtitulek se do 600 px skrývá.
+- Opraveno: drobné popisky 9–11,5 px (podtitulek, štítky, hlavičky tabulek, patička, formulář, galerie) zvětšeny na min. 12 px.
+- Opraveno (telefony): větší dotykové plochy odkazů v patičce a drobečkové navigaci, zaškrtávací pole 22 px.
+- Opraveno (PC): dlouhé řádky upozornění, ceníku a lišty o rebrandingu omezeny na ~75 znaků.
+- Výsledek: žádné vodorovné přetečení, žádný text pod 12 px; ověřeno v náhledu (375 / 768 / 1440 px). ASSET_VERSION 15.
+
 ## Revize 13 – GitHub a kontrola e-mailů (28. 11. 2026)
 - GitHub `vectofab/vectofab-web`: popis „Web VectoFab – CAD konstrukce, MKP simulace, 3D tisk a laserové gravírování“, web https://vectofab.cz.
 - Lokální `origin` přepnut na `https://github.com/vectofab/vectofab-web.git` (ověřeno `git ls-remote`).
