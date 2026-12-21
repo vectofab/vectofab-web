@@ -4,6 +4,11 @@ Datum: 26. 11. 2026 · Větev: `claude/printlab-vectofab-rebranding-7042bb` · Z
 
 > **Nic nebylo nasazeno ani pushnuto.** Merge do `main`, push a nasazení na Netlify jsou rozhodnutím majitele (viz kap. G).
 > Rollback: `git checkout backup/pre-vectofab-2026-11-26` nebo nemergovat větev.
+## Revize 16 – užší logo v hlavičce (21. 12. 2026)
+- Nápis VECTOFAB v hlavičce byl roztažený do šířky podtitulku (flex stretch) – opraveno, nápis má přirozený poměr (162 × 16 px).
+- Podtitulek se na tabletu a PC zalamuje do dvou řádků pod nápis; celé logo v hlavičce 359 → 263 px. Na telefonu (≤ 600 px) jen symbol + nápis.
+- ASSET_VERSION 18.
+
 ## Revize 15 – Snapmaker U1 a příběh značky (21. 12. 2026)
 - Panel „Moje tiskárny“ (úvod + O mně): nová první záložka Snapmaker U1 s parametry z oficiální stránky výrobce (snapmaker.com/en-EU/snapmaker-u1/specs): 270 × 270 × 270 mm, 4 tiskové hlavy, až 500 mm/s / 20 000 mm/s², tryska 300 °C, podložka 100 °C, PLA/PETG/TPU/PVA/PCTG (ABS/ASA/PA/PC jen s volitelným horním krytem – neuvedeno).
 - Náhled: fotografie od majitele `img/snapmaker-u1.jpg` (upraveno na 16 : 9, 1200 × 675) se štítkem „Nové“; ilustrace SVG odstraněna. ASSET_VERSION 17.
