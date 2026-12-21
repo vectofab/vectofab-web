@@ -5,10 +5,10 @@ import { img, readJSON, PRINTERS_PANEL, FEM_SVG } from './_shared.mjs';
 const SECTIONS = [
   {
     id: 'print', icon: 'print', meta: 'Tisková plocha: 320 × 330 × 350 mm', title: '3D Tisk FDM/FFF',
-    text: ['FDM/FFF (Fused Deposition Modeling / Fused Filament Fabrication) je aditivní technologie výroby spočívající v nanášení roztavených vrstev termoplastu. Disponuji dvěma tiskárnami s odlišnými tiskovými objemy a parametry pro flexibilní zpracování zakázek od jednoho kusu po malé série.',
-      'Výška vrstvy v rozsahu 0,05–0,5 mm umožňuje nastavit poměr kvality povrchu a rychlosti výroby dle charakteru zakázky. Obě tiskárny jsou vybaveny uzavřenou tiskovou komorou, která zajišťuje stabilní teplotní prostředí nezbytné pro tisk technických termoplastů a kompozitních materiálů s karbonovou nebo skelnou výztuží.'],
-    list: ['Prototypy, funkční díly a technické komponenty', 'Designové objekty, dekorace a dárky', 'Tisk z podkladů zákazníka (STL, STEP, 3MF)', 'Vícebarevný tisk (až 4 barvy, systém IFS)', 'Technické termoplasty a kompozity (ABS, ASA, PA, CF)'],
-    tags: ['PLA', 'PLA-CF', 'PETG', 'PETG-CF', 'ABS', 'ASA', 'PA', 'TPU'],
+    text: ['FDM/FFF (Fused Deposition Modeling / Fused Filament Fabrication) je aditivní technologie výroby spočívající v nanášení roztavených vrstev termoplastu. Disponuji třemi tiskárnami s odlišnými tiskovými objemy a parametry pro flexibilní zpracování zakázek od jednoho kusu po malé série. Nejnovější Snapmaker U1 má čtyři samostatné tiskové hlavy, které se během tisku automaticky střídají – díl tak může kombinovat až čtyři barvy nebo materiály, například rozpustné podpory z PVA.',
+      'Výška vrstvy v rozsahu 0,05–0,5 mm umožňuje nastavit poměr kvality povrchu a rychlosti výroby dle charakteru zakázky. Snapmaker 2.0 A350T a Flashforge AD5X jsou vybaveny uzavřenou tiskovou komorou, která zajišťuje stabilní teplotní prostředí nezbytné pro tisk technických termoplastů a kompozitních materiálů s karbonovou nebo skelnou výztuží.'],
+    list: ['Prototypy, funkční díly a technické komponenty', 'Designové objekty, dekorace a dárky', 'Tisk z podkladů zákazníka (STL, STEP, 3MF)', 'Rozpustné podpory (PVA) pro složité tvary', 'Vícebarevný a vícemateriálový tisk (až 4 barvy – 4 tiskové hlavy U1 nebo systém IFS)', 'Technické termoplasty a kompozity (ABS, ASA, PA, CF)'],
+    tags: ['PLA', 'PLA-CF', 'PETG', 'PETG-CF', 'PCTG', 'ABS', 'ASA', 'PA', 'TPU', 'PVA'],
     price: 'cenik.html#tisk', svc: 'tisk',
     imgs: [['img/print-1.jpg', '3D tisk ukázka 1'], ['img/print-2.png', '3D tisk ukázka 2'], ['img/print-3.jpg', '3D tisk ukázka 3'], ['img/print-4.jpg', '3D tisk ukázka 4']],
   },
@@ -180,7 +180,23 @@ ${pageHero({ crumbs: [['O mně']], eyebrow: 'Kdo jsem', title: 'O mně', lead: '
   </div>
 </section>
 
-<section class="section section--alt">
+<section class="section section--alt brand-story">
+  <div class="container split">
+    <div class="brand-story-logo reveal"><img src="img/brand/vectofab-logo.svg" alt="Logo VectoFab" width="470" height="298" loading="lazy" decoding="async"></div>
+    <div class="reveal">
+      <p class="eyebrow">Rebranding</p>
+      <h2>Z PRINT LAB je VectoFab</h2>
+      <p class="lead" style="margin-top:1rem">PRINT LAB vznikl kolem 3D tisku. Dnes nabízím celou cestu od návrhu přes výpočet až po výrobu – a k tomu patří i nové jméno.</p>
+      <dl class="brand-meaning">
+        <div><dt><span class="text-blue">Vecto</span></dt><dd>Od vektoru – přesná geometrie v CAD a síly a napětí, které ověřuji MKP analýzou.</dd></div>
+        <div><dt><span class="text-accent">Fab</span></dt><dd>Z anglického <em>fabrication</em> – vlastní výroba: 3D tisk a laserové gravírování.</dd></div>
+      </dl>
+      <p style="margin-top:1.25rem;color:var(--text-2)">Logo spojuje obě části: modrá trojúhelníková síť připomíná výpočetní síť MKP, bílé F představuje výrobu a oranžová linie uprostřed je tryska, která návrh mění ve skutečný díl. Lidé, přístup ani kvalita se nemění.</p>
+    </div>
+  </div>
+</section>
+
+<section class="section">
   <div class="container">
     <div class="section-head section-head--center reveal"><p class="eyebrow">Moje hodnoty</p><h2>Na čem mi záleží…</h2></div>
     <div class="grid-3">

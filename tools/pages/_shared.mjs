@@ -76,10 +76,22 @@ export const FEM_SVG = `<figure class="fem-figure">
 
 export const PRINTERS_PANEL = `<div class="spec-panel" data-tabs>
   <div class="spec-tabs" role="tablist" aria-label="Výrobní zařízení">
-    <button class="spec-tab" type="button" role="tab" id="tab-snapmaker" aria-selected="true" aria-controls="panel-snapmaker">Snapmaker 2.0 A350T</button>
+    <button class="spec-tab" type="button" role="tab" id="tab-u1" aria-selected="true" aria-controls="panel-u1">Snapmaker U1 <span class="spec-new">Nově</span></button>
+    <button class="spec-tab" type="button" role="tab" id="tab-snapmaker" aria-selected="false" aria-controls="panel-snapmaker" tabindex="-1">Snapmaker A350T</button>
     <button class="spec-tab" type="button" role="tab" id="tab-flashforge" aria-selected="false" aria-controls="panel-flashforge" tabindex="-1">Flashforge AD5X</button>
   </div>
-  <div class="spec-body" role="tabpanel" id="panel-snapmaker" aria-labelledby="tab-snapmaker">
+  <div class="spec-body" role="tabpanel" id="panel-u1" aria-labelledby="tab-u1">
+    <img class="spec-img" src="img/snapmaker-u1.svg" alt="Ilustrace 3D tiskárny Snapmaker U1 se čtyřmi výměnnými tiskovými hlavami" width="800" height="450" loading="lazy" decoding="async">
+    <dl class="spec-list">
+      <div><dt>Tiskový prostor</dt><dd>270 × 270 × 270 mm</dd></div>
+      <div><dt>Tiskové hlavy</dt><dd>4 samostatné, automatická výměna</dd></div>
+      <div><dt>Rychlost / zrychlení</dt><dd>až 500 mm/s · 20 000 mm/s²</dd></div>
+      <div><dt>Teplota trysky / podložky</dt><dd>max. 300 / 100 °C</dd></div>
+      <div><dt>Vícebarevný tisk</dt><dd>až 4 barvy či materiály v jednom dílu</dd></div>
+      <div><dt>Materiály</dt><dd>PLA, PETG, TPU, PVA, PCTG</dd></div>
+    </dl>
+  </div>
+  <div class="spec-body" role="tabpanel" id="panel-snapmaker" aria-labelledby="tab-snapmaker" hidden>
     <img class="spec-img" src="img/snapmaker.jpg" alt="Modulární stroj Snapmaker 2.0 A350T pro 3D tisk a laserové gravírování" width="800" height="450" loading="lazy" decoding="async">
     <dl class="spec-list">
       <div><dt>Tiskový prostor</dt><dd>320 × 330 × 350 mm</dd></div>
