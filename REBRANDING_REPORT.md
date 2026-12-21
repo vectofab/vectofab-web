@@ -6,7 +6,7 @@ Datum: 26. 11. 2026 · Větev: `claude/printlab-vectofab-rebranding-7042bb` · Z
 > Rollback: `git checkout backup/pre-vectofab-2026-11-26` nebo nemergovat větev.
 ## Revize 16 – užší logo v hlavičce (21. 12. 2026)
 - Nápis VECTOFAB v hlavičce byl roztažený do šířky podtitulku (flex stretch) – opraveno, nápis má přirozený poměr (162 × 16 px).
-- Podtitulek se na tabletu a PC zalamuje do dvou řádků pod nápis; celé logo v hlavičce 359 → 263 px. Na telefonu (≤ 600 px) jen symbol + nápis.
+- Podtitulek na jednom řádku pod nápisem (přání majitele, 11,2 px); na telefonu (≤ 600 px) jen symbol + nápis. ASSET_VERSION 19.
 - ASSET_VERSION 18.
 
 ## Revize 15 – Snapmaker U1 a příběh značky (21. 12. 2026)
