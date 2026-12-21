@@ -76,12 +76,12 @@ export const FEM_SVG = `<figure class="fem-figure">
 
 export const PRINTERS_PANEL = `<div class="spec-panel" data-tabs>
   <div class="spec-tabs" role="tablist" aria-label="Výrobní zařízení">
-    <button class="spec-tab" type="button" role="tab" id="tab-u1" aria-selected="true" aria-controls="panel-u1">Snapmaker U1 <span class="spec-new">Nově</span></button>
+    <button class="spec-tab" type="button" role="tab" id="tab-u1" aria-selected="true" aria-controls="panel-u1">Snapmaker U1 <span class="spec-new">Nové</span></button>
     <button class="spec-tab" type="button" role="tab" id="tab-snapmaker" aria-selected="false" aria-controls="panel-snapmaker" tabindex="-1">Snapmaker A350T</button>
     <button class="spec-tab" type="button" role="tab" id="tab-flashforge" aria-selected="false" aria-controls="panel-flashforge" tabindex="-1">Flashforge AD5X</button>
   </div>
   <div class="spec-body" role="tabpanel" id="panel-u1" aria-labelledby="tab-u1">
-    <img class="spec-img" src="img/snapmaker-u1.svg" alt="Ilustrace 3D tiskárny Snapmaker U1 se čtyřmi výměnnými tiskovými hlavami" width="800" height="450" loading="lazy" decoding="async">
+    <div class="spec-img-wrap"><img class="spec-img spec-img--contain" src="img/snapmaker-u1.jpg" alt="3D tiskárna Snapmaker U1 se čtyřmi výměnnými tiskovými hlavami" width="1200" height="675" loading="lazy" decoding="async"><span class="spec-img-badge">Nové</span></div>
     <dl class="spec-list">
       <div><dt>Tiskový prostor</dt><dd>270 × 270 × 270 mm</dd></div>
       <div><dt>Tiskové hlavy</dt><dd>4 samostatné, automatická výměna</dd></div>
