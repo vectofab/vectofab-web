@@ -6,7 +6,7 @@ Datum: 26. 11. 2026 · Větev: `claude/printlab-vectofab-rebranding-7042bb` · Z
 > Rollback: `git checkout backup/pre-vectofab-2026-11-26` nebo nemergovat větev.
 ## Revize 15 – Snapmaker U1 a příběh značky (21. 12. 2026)
 - Panel „Moje tiskárny“ (úvod + O mně): nová první záložka Snapmaker U1 s parametry z oficiální stránky výrobce (snapmaker.com/en-EU/snapmaker-u1/specs): 270 × 270 × 270 mm, 4 tiskové hlavy, až 500 mm/s / 20 000 mm/s², tryska 300 °C, podložka 100 °C, PLA/PETG/TPU/PVA/PCTG (ABS/ASA/PA/PC jen s volitelným horním krytem – neuvedeno).
-- Náhled: zatím vlastní ilustrace `img/snapmaker-u1.svg` – fotografii nahradit vlastní fotkou tiskárny (stejný poměr 16 : 9).
+- Náhled: vlastní ilustrace `img/snapmaker-u1.svg` (rozhodnutí majitele: ponechat ilustraci místo fotografie).
 - Služby: tři tiskárny, vícebarevný/vícemateriálový tisk, rozpustné podpory PVA, štítky PCTG a PVA; uzavřená komora upřesněna jen na A350T a AD5X.
 - O mně: věta v bio, dovednost „Vícemateriálový tisk“, milník „Snapmaker U1“ a „Z PRINT LAB je VectoFab“, nová sekce „Rebranding“ s logem a významem názvu (Vecto/Fab) a loga – k ověření majitelem.
 - ASSET_VERSION 16.
